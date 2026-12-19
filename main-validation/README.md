@@ -42,3 +42,5 @@ Pooling both pairs descriptively, MP4-only throughput improved 4.67% at C1 and 5
 ## Main update after the benchmark
 
 The patch applies unchanged to cde8b75cbcdb2f8b434468b9b739845c24c6863a. The three intervening commits left the multimodal code, its tests and Qwen3-VL model unchanged. For the focused regression run we mounted the only changed runtime module (Sparse MLA) from that revision over the a6768a2ac wheel alongside the candidate. The MP4, edit list and broken frame selection in latest.sh passed (4 passed, 129 deselected). Ruff checks, formatting and git diff --check passed on the updated checkout. HTTP measurements above remain pinned to a6768a2ac.
+
+[Follow-up CPU investigation of slow requests and decoded frame transfer](tail/README.md)

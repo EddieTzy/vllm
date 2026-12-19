@@ -1,0 +1,28 @@
+replay distinct matching files 4
+1 A 4 wall 0 mean/P95 871.3 3214.8 draw dispatch/decode/return/total 25 1973 1217 3215 max small dispatch/return 5 48
+2 B 4 wall 0 mean/P95 789.1 2930.0 draw dispatch/decode/return/total 21 1679 1231 2930 max small dispatch/return 6 55
+3 B 4 wall 0 mean/P95 765.8 2857.5 draw dispatch/decode/return/total 17 1568 1273 2857 max small dispatch/return 4 43
+4 A 4 wall 0 mean/P95 859.3 3162.3 draw dispatch/decode/return/total 19 1985 1158 3162 max small dispatch/return 12 44
+ipc distinct matching files 4
+1 A 2 wall 0 mean/P95 1698.5 3352.9 draw dispatch/decode/return/total 25 1989 1338 3353 max small dispatch/return 2 4
+2 M 4 wall 0 mean/P95 668.8 2392.5 draw dispatch/decode/return/total 19 1944 429 2392 max small dispatch/return 5 40
+3 M 4 wall 0 mean/P95 679.7 2419.9 draw dispatch/decode/return/total 18 1980 421 2420 max small dispatch/return 24 40
+4 A 4 wall 0 mean/P95 870.5 3249.7 draw dispatch/decode/return/total 19 1932 1298 3250 max small dispatch/return 5 26
+5 A 4 wall 0 mean/P95 986.9 3074.2 draw dispatch/decode/return/total 15 1771 1288 3074 max small dispatch/return 596 40
+6 M 4 wall 0 mean/P95 608.7 2190.3 draw dispatch/decode/return/total 17 1791 382 2190 max small dispatch/return 3 25
+7 M 4 wall 0 mean/P95 609.2 2219.4 draw dispatch/decode/return/total 15 1772 433 2219 max small dispatch/return 3 28
+8 A 4 wall 0 mean/P95 1091.8 2982.4 draw dispatch/decode/return/total 16 1748 1218 2982 max small dispatch/return 504 639
+9 A 4 wall 0 mean/P95 1023.1 3004.8 draw dispatch/decode/return/total 10 1790 1205 3005 max small dispatch/return 511 24
+10 M 4 wall 0 mean/P95 633.4 2322.5 draw dispatch/decode/return/total 13 1896 414 2322 max small dispatch/return 5 30
+11 M 4 wall 0 mean/P95 666.3 2456.5 draw dispatch/decode/return/total 14 2034 409 2456 max small dispatch/return 3 29
+12 A 4 wall 0 mean/P95 1013.3 2986.5 draw dispatch/decode/return/total 11 1791 1185 2986 max small dispatch/return 491 28
+mix distinct matching files 46
+1 A 46 wall 4.624 mean/P95 228.8 1362.4 draw dispatch/decode/return/total 16 2417 1102 3536 max small dispatch/return 384 99
+2 M 46 wall 3.732 mean/P95 176.3 1140.5 draw dispatch/decode/return/total 9 2348 380 2736 max small dispatch/return 9 51
+3 Z 46 wall 3.64 mean/P95 168.7 1106.1 draw dispatch/decode/return/total 8 2273 323 2604 max small dispatch/return 30 66
+4 Z 46 wall 3.755 mean/P95 212.1 1300.6 draw dispatch/decode/return/total 11 2980 313 3304 max small dispatch/return 6 93
+5 M 46 wall 3.779 mean/P95 216.4 1365.8 draw dispatch/decode/return/total 17 2959 432 3408 max small dispatch/return 26 88
+6 A 46 wall 4.285 mean/P95 244.7 1573.1 draw dispatch/decode/return/total 9 2954 1016 3979 max small dispatch/return 40 62
+A big 6 wall 8.909 mean latency 236.76 big mean return 713.5
+M big 6 wall 7.511 mean latency 196.35 big mean return 286.5
+Z big 6 wall 7.394 mean latency 190.41 big mean return 205.95
