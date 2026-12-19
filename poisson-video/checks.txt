@@ -1,0 +1,8 @@
+AD 259 OK 9 over-budget 400 length stops 105 total input/output 1197306 28975 worst schedule drift ms 2.34
+BD 259 OK 9 over-budget 400 length stops 104 total input/output 1197306 28852 worst schedule drift ms 2.57
+AT 259 OK 9 over-budget 400 length stops 98 total input/output 1197306 28795 worst schedule drift ms 6.41
+BT 259 OK 9 over-budget 400 length stops 104 total input/output 1197306 28747 worst schedule drift ms 3.03
+AX 96 OK 0 over-budget 400 length stops 6 total input/output 431369 14961 worst schedule drift ms 4.16
+BX 96 OK 0 over-budget 400 length stops 6 total input/output 431369 15051 worst schedule drift ms 3.88
+AXT 96 OK 0 over-budget 400 length stops 7 total input/output 431369 14738 worst schedule drift ms 3.18
+BXT 96 OK 0 over-budget 400 length stops 7 total input/output 431369 14705 worst schedule drift ms 4.12

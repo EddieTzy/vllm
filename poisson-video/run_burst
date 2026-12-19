@@ -1,0 +1,23 @@
+set -eu
+d=q3vl-profile/field
+for r in "$@";do
+ if [ "$r" != AD ];then
+  bash "$d/launch" "$r" &
+  pid=$!
+ fi
+ for i in {1..480};do
+   if grep -qs 'Application startup complete' "$d/server$r.log";then break;fi
+   if [ "$r" != AD ] && ! kill -0 "$pid" 2>/dev/null;then tail -c600 "$d/server$r.log";exit 1;fi
+   sleep 1
+ done
+ grep -qs 'Application startup complete' "$d/server$r.log"
+ trap 'sudo docker stop -t 20 qvlfield' EXIT
+ sudo docker exec qvlfield bash -c 'cd /study/ipc/.venv/lib/python3.13/site-packages;sha256sum vllm/multimodal/video_decoders/opencv.py;python -c "import sys,vllm;print(sys.version);print(vllm.__version__,vllm.__file__)"' >"$d/version$r"
+ sudo docker exec qvlfield python -u /study/field/burst_client.py >"$d/$r.jsonl" 2>"$d/$r.err"
+ sudo docker stop -t 20 qvlfield
+ trap - EXIT
+ if [ "$r" != AD ];then wait "$pid" || true;fi
+ grep '"group"' "$d/$r.jsonl"
+ test "$(grep -c '"group"' "$d/$r.jsonl")" = 4
+ sleep 2
+done

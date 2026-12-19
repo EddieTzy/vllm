@@ -1,0 +1,12 @@
+set -eu
+cd q3vl-profile
+test "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)" -lt 1000
+RUN=$1
+ARM=${RUN:0:1}
+opts=()
+if [[ $RUN == *T ]]; then opts=(--long-prefill-token-threshold 1024);fi
+case $ARM in
+A) extra=();;
+B) extra=(-v "$PWD/ipc/opencv.py:/study/ipc/.venv/lib/python3.13/site-packages/vllm/multimodal/video_decoders/opencv.py:ro");;
+esac
+sudo docker run --rm --name qvlfield --gpus device=0 --network none --shm-size 16g -v "$PWD/latest/sparse_mla_attention.py:/study/ipc/.venv/lib/python3.13/site-packages/vllm/model_executor/layers/attention/sparse_mla_attention.py:ro" -v "$PWD:/study" -v "$PWD/cache:/root/.cache" "${extra[@]}" -e VIRTUAL_ENV=/study/ipc/.venv -e PATH=/study/ipc/.venv/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin -e HF_HUB_OFFLINE=1 -e VLLM_NO_USAGE_STATS=1 -e LD_LIBRARY_PATH=/usr/local/cuda-13.2/compat:/opt/vllm-omni-cudnn/nvidia/cudnn/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 -e VLLM_PLUGINS= --entrypoint /study/ipc/.venv/bin/vllm local/omni-profile:cu132-vllm035 serve /study/model --host 127.0.0.1 --allowed-local-media-path /study/field/clips "${opts[@]}" >field/server$RUN.log 2>&1

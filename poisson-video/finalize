@@ -1,0 +1,23 @@
+set -eu
+tags="AD BD AT BT AX BX AXT BXT"
+python check.py $tags >checks.txt
+python report.py $tags >results.txt
+python gap.py $tags >stalls.txt
+python tables.py >tables.md
+python - <<'PY'
+import report
+import json
+from pathlib import Path
+sizes={x[1]:int(x[2]) for x in (l.split() for l in open('pixels.log') if l.startswith('MATCH'))}
+assert len(sizes)==68
+assert sum(x>=32*1024**2 for x in sizes.values())==25
+for p in ('plan.json','burst.json'):
+    for g in json.load(open(p)):
+        if g['kind'] not in ('small','large','mix'):continue
+        if g['kind']!='mix':assert all((sizes[x['clip']]>=32*1024**2)==(g['kind']=='large') for x in g['requests'])
+for pair in ['AD BD','AT BT','AX BX','AXT BXT']:
+    a,b=[report.read(t)[1] for t in pair.split()]
+    assert a.keys()==b.keys()
+    assert all(a[k]['clip']==b[k]['clip'] and a[k]['at']==b[k]['at'] and a[k]['usage']['prompt_tokens']==b[k]['usage']['prompt_tokens'] for k in a)
+    print(pair,'matched prompt lengths',len(a),'text hashes',sum(a[k]['answer']==b[k]['answer'] for k in a))
+PY

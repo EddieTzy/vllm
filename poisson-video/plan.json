@@ -1,0 +1,1732 @@
+[
+ {
+  "kind": "warm",
+  "c": 4,
+  "rate": 12,
+  "requests": [
+   {
+    "clip": "Moments01.mp4",
+    "at": 0,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments03.mp4",
+    "at": 0.058195,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "ssv202.webm",
+    "at": 0.084094,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "sample_demo_1.mp4",
+    "at": 0.162565,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   }
+  ]
+ },
+ {
+  "kind": "over",
+  "c": 2,
+  "rate": 4,
+  "requests": [
+   {
+    "clip": "p3129671.mp4",
+    "at": 0,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p3130284.mp4",
+    "at": 0.909064,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "p3141209.mp4",
+    "at": 1.318949,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "p3209298.mp4",
+    "at": 1.360231,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p3254012.mp4",
+    "at": 1.511168,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p3571264.mp4",
+    "at": 1.633888,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p854671.mp4",
+    "at": 2.573955,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "p854999.mp4",
+    "at": 2.656679,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "p856857.mp4",
+    "at": 2.967883,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 1,
+  "rate": 4.5,
+  "requests": [
+   {
+    "clip": "ssv203.webm",
+    "at": 0,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p853870.mp4",
+    "at": 0.378927,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "p857195.mp4",
+    "at": 0.496106,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "ssv200.webm",
+    "at": 0.532114,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 0.577856,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "sample_demo_1.mp4",
+    "at": 0.712828,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments15.mp4",
+    "at": 0.857648,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "sample_demo_3.mp4",
+    "at": 0.957478,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 1.003623,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 1.057924,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p3209828.mp4",
+    "at": 1.195206,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p857136.mp4",
+    "at": 1.416749,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   }
+  ]
+ },
+ {
+  "kind": "small",
+  "c": 1,
+  "rate": 11,
+  "requests": [
+   {
+    "clip": "sample_demo_3.mp4",
+    "at": 0,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 0.012262,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv211.webm",
+    "at": 0.107505,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "sample_demo_1.mp4",
+    "at": 0.201772,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 0.333554,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv208.webm",
+    "at": 0.410429,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv210.webm",
+    "at": 0.448444,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments14.mp4",
+    "at": 0.610756,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 0.82655,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments13.mp4",
+    "at": 0.840032,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   }
+  ]
+ },
+ {
+  "kind": "large",
+  "c": 1,
+  "rate": 2.7,
+  "requests": [
+   {
+    "clip": "p852038.mp4",
+    "at": 0,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p854008.mp4",
+    "at": 0.119369,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 0.54054,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p857195.mp4",
+    "at": 0.698847,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p3209828.mp4",
+    "at": 0.75027,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p855633.mp4",
+    "at": 0.901365,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p3752531.mp4",
+    "at": 1.288441,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p856356.mp4",
+    "at": 1.360863,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 4,
+  "rate": 4.5,
+  "requests": [
+   {
+    "clip": "ssv212.webm",
+    "at": 0,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Big_Buck_Bunny_720_10s_10MB.mp4",
+    "at": 0.111585,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 0.291701,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p852038.mp4",
+    "at": 0.746359,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments01.mp4",
+    "at": 0.793429,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments03.mp4",
+    "at": 0.826206,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p3015510.mp4",
+    "at": 0.836508,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "Moments07.mp4",
+    "at": 0.843639,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments18.mp4",
+    "at": 0.894692,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 1.197847,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p3045163.mp4",
+    "at": 1.268811,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments15.mp4",
+    "at": 1.412368,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "ssv202.webm",
+    "at": 1.414001,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 1.604888,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p855633.mp4",
+    "at": 1.885094,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments00.mp4",
+    "at": 1.91366,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 1.919893,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p3195394.mp4",
+    "at": 2.145689,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 2.641367,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv204.webm",
+    "at": 2.918322,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   }
+  ]
+ },
+ {
+  "kind": "small",
+  "c": 4,
+  "rate": 11,
+  "requests": [
+   {
+    "clip": "Moments01.mp4",
+    "at": 0,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments14.mp4",
+    "at": 0.150075,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "sample_demo_1.mp4",
+    "at": 0.290848,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv202.webm",
+    "at": 0.419421,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "ssv219.webm",
+    "at": 0.473531,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments09.mp4",
+    "at": 0.49822,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "ssv208.webm",
+    "at": 0.584519,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv205.webm",
+    "at": 0.661615,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments16.mp4",
+    "at": 0.712875,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv206.webm",
+    "at": 0.755618,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 0.875174,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 0.895992,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv203.webm",
+    "at": 1.091346,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv217.webm",
+    "at": 1.1971,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 1.240861,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "sample_video_2.avi",
+    "at": 1.263173,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   }
+  ]
+ },
+ {
+  "kind": "large",
+  "c": 4,
+  "rate": 2.7,
+  "requests": [
+   {
+    "clip": "p857195.mp4",
+    "at": 0,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p853870.mp4",
+    "at": 0.06733,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p3135811.mp4",
+    "at": 1.204353,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "p857251.mp4",
+    "at": 1.387852,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p856309.mp4",
+    "at": 1.823329,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "p852038.mp4",
+    "at": 1.838888,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p853919.mp4",
+    "at": 2.36492,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p857134.mp4",
+    "at": 2.451938,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "pedestrians.avi",
+    "at": 2.611532,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 2.911757,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "Big_Buck_Bunny_720_10s_10MB.mp4",
+    "at": 3.171371,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "p855633.mp4",
+    "at": 3.556145,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 8,
+  "rate": 4.5,
+  "requests": [
+   {
+    "clip": "draw.mp4",
+    "at": 0,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments16.mp4",
+    "at": 0.004213,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "ssv219.webm",
+    "at": 0.329577,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments06.mp4",
+    "at": 0.384151,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "ssv208.webm",
+    "at": 0.445199,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments17.mp4",
+    "at": 0.951608,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 0.985848,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p3015510.mp4",
+    "at": 1.010215,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "p853919.mp4",
+    "at": 1.085084,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv202.webm",
+    "at": 1.593357,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p854008.mp4",
+    "at": 1.719251,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 1.941944,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p856356.mp4",
+    "at": 2.87873,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments10.mp4",
+    "at": 2.945615,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv210.webm",
+    "at": 2.973589,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p854925.mp4",
+    "at": 3.277327,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv206.webm",
+    "at": 3.977333,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments12.mp4",
+    "at": 4.066133,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 4.350036,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 4.626113,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments09.mp4",
+    "at": 4.710533,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "p857134.mp4",
+    "at": 4.79037,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments15.mp4",
+    "at": 5.112259,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 5.166155,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p3135811.mp4",
+    "at": 5.199556,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv217.webm",
+    "at": 5.784098,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "p857136.mp4",
+    "at": 6.146649,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "sample_video_2.avi",
+    "at": 6.404321,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   }
+  ]
+ },
+ {
+  "kind": "small",
+  "c": 8,
+  "rate": 11,
+  "requests": [
+   {
+    "clip": "ssv219.webm",
+    "at": 0,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "ssv216.webm",
+    "at": 0.01638,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv202.webm",
+    "at": 0.084565,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments12.mp4",
+    "at": 0.104402,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments17.mp4",
+    "at": 0.157533,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments10.mp4",
+    "at": 0.240305,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv218.webm",
+    "at": 0.410593,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "ssv208.webm",
+    "at": 0.644906,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "Moments16.mp4",
+    "at": 0.897441,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "Moments01.mp4",
+    "at": 0.897711,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "Moments06.mp4",
+    "at": 1.153727,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "ssv212.webm",
+    "at": 1.18397,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv206.webm",
+    "at": 1.309181,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 1.408889,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments03.mp4",
+    "at": 1.408927,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 1.454366,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments02.mp4",
+    "at": 1.537571,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 1.553855,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "sample_video_2.avi",
+    "at": 1.654858,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 1.684268,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv210.webm",
+    "at": 1.838445,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv209.webm",
+    "at": 1.850663,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv217.webm",
+    "at": 2.010917,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "sample_demo_3.mp4",
+    "at": 2.300416,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   }
+  ]
+ },
+ {
+  "kind": "large",
+  "c": 8,
+  "rate": 2.7,
+  "requests": [
+   {
+    "clip": "p853919.mp4",
+    "at": 0,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p854008.mp4",
+    "at": 0.059408,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "pedestrians.avi",
+    "at": 0.557756,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p857136.mp4",
+    "at": 0.705295,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p857195.mp4",
+    "at": 2.713135,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p857251.mp4",
+    "at": 2.815416,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Big_Buck_Bunny_720_10s_10MB.mp4",
+    "at": 2.871295,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p855029.mp4",
+    "at": 3.475661,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p854925.mp4",
+    "at": 3.708636,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p3135811.mp4",
+    "at": 3.872705,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p3015493.mp4",
+    "at": 3.958653,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 4.541551,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "draw.mp4",
+    "at": 4.641379,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p856356.mp4",
+    "at": 5.306906,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p856309.mp4",
+    "at": 5.376897,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p3209828.mp4",
+    "at": 5.776101,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 16,
+  "rate": 4.5,
+  "requests": [
+   {
+    "clip": "ssv214.webm",
+    "at": 0,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments00.mp4",
+    "at": 0.099578,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p3015493.mp4",
+    "at": 0.616013,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p857134.mp4",
+    "at": 0.680138,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments13.mp4",
+    "at": 0.821723,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 0.943761,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments17.mp4",
+    "at": 0.965165,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "ssv212.webm",
+    "at": 1.094207,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments02.mp4",
+    "at": 1.153345,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments12.mp4",
+    "at": 1.592605,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "ssv217.webm",
+    "at": 2.070088,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments16.mp4",
+    "at": 2.660184,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "sample_demo_3.mp4",
+    "at": 2.856329,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 2.927152,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv204.webm",
+    "at": 3.082394,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 3.437061,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv209.webm",
+    "at": 4.170646,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 4.534056,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv215.webm",
+    "at": 5.590895,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p857251.mp4",
+    "at": 6.114651,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments09.mp4",
+    "at": 6.18142,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments01.mp4",
+    "at": 6.639015,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "draw.mp4",
+    "at": 6.807288,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p853870.mp4",
+    "at": 7.019259,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p3135811.mp4",
+    "at": 7.349154,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments14.mp4",
+    "at": 7.382301,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p853919.mp4",
+    "at": 7.428501,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p857136.mp4",
+    "at": 7.476792,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p854925.mp4",
+    "at": 7.863608,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 8.014903,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "Moments15.mp4",
+    "at": 8.591605,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Big_Buck_Bunny_720_10s_10MB.mp4",
+    "at": 8.651987,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p857195.mp4",
+    "at": 9.254811,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "Moments03.mp4",
+    "at": 9.267023,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "ssv201.webm",
+    "at": 9.320623,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "p856973.mp4",
+    "at": 9.880188,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "sample_video_2.avi",
+    "at": 9.918826,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p856309.mp4",
+    "at": 10.413771,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "ssv219.webm",
+    "at": 10.46321,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p852038.mp4",
+    "at": 10.859978,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "ssv206.webm",
+    "at": 11.207009,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv211.webm",
+    "at": 11.287065,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments05.mp4",
+    "at": 11.311123,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "ssv207.webm",
+    "at": 11.369149,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments07.mp4",
+    "at": 11.516005,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv218.webm",
+    "at": 11.533284,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 11.71998,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "pedestrians.avi",
+    "at": 11.759296,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   }
+  ]
+ },
+ {
+  "kind": "small",
+  "c": 16,
+  "rate": 11,
+  "requests": [
+   {
+    "clip": "Moments07.mp4",
+    "at": 0,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv200.webm",
+    "at": 0.042035,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "ssv214.webm",
+    "at": 0.170654,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments14.mp4",
+    "at": 0.233059,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "Moments09.mp4",
+    "at": 0.26575,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments11.mp4",
+    "at": 0.33718,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "Moments03.mp4",
+    "at": 0.469941,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv203.webm",
+    "at": 0.549143,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "ssv201.webm",
+    "at": 0.68031,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv217.webm",
+    "at": 0.989158,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv215.webm",
+    "at": 1.052816,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "Moments18.mp4",
+    "at": 1.060358,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "Moments04.mp4",
+    "at": 1.064756,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv213.webm",
+    "at": 1.289086,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv211.webm",
+    "at": 1.445358,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "sample_demo_1.mp4",
+    "at": 1.732064,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "ssv216.webm",
+    "at": 1.843084,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments05.mp4",
+    "at": 1.848552,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv210.webm",
+    "at": 1.870476,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments17.mp4",
+    "at": 1.957322,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments12.mp4",
+    "at": 2.131366,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments06.mp4",
+    "at": 2.402706,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments13.mp4",
+    "at": 2.408032,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "ssv208.webm",
+    "at": 2.491921,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "ssv206.webm",
+    "at": 2.967405,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "Moments16.mp4",
+    "at": 3.135336,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "Moments01.mp4",
+    "at": 3.207476,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128
+   },
+   {
+    "clip": "sample_video_2.avi",
+    "at": 3.350996,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "ssv204.webm",
+    "at": 3.414226,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "Moments00.mp4",
+    "at": 3.554361,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "ssv207.webm",
+    "at": 3.604764,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "ssv205.webm",
+    "at": 3.626389,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "Moments08.mp4",
+    "at": 4.050883,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments10.mp4",
+    "at": 4.05357,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "sample_demo_3.mp4",
+    "at": 4.107744,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "Moments15.mp4",
+    "at": 4.129655,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "Moments19.mp4",
+    "at": 4.22811,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "Moments02.mp4",
+    "at": 4.338647,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "ssv219.webm",
+    "at": 4.4959,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "ssv209.webm",
+    "at": 4.592762,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   }
+  ]
+ },
+ {
+  "kind": "large",
+  "c": 16,
+  "rate": 2.7,
+  "requests": [
+   {
+    "clip": "draw.mp4",
+    "at": 0,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p855633.mp4",
+    "at": 0.15577,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p3135811.mp4",
+    "at": 0.197002,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p854700.mp4",
+    "at": 1.137676,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p3045163.mp4",
+    "at": 1.147095,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "p856309.mp4",
+    "at": 2.028698,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p853870.mp4",
+    "at": 2.22885,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p857134.mp4",
+    "at": 2.229816,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p3195394.mp4",
+    "at": 2.74203,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p856356.mp4",
+    "at": 3.152194,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p853919.mp4",
+    "at": 3.56019,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 256
+   },
+   {
+    "clip": "p855029.mp4",
+    "at": 4.50527,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p854008.mp4",
+    "at": 4.549488,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64
+   },
+   {
+    "clip": "p3015493.mp4",
+    "at": 4.556981,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p857251.mp4",
+    "at": 5.192436,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   },
+   {
+    "clip": "p852038.mp4",
+    "at": 6.386322,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 128
+   },
+   {
+    "clip": "p857136.mp4",
+    "at": 6.431345,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "p3015510.mp4",
+    "at": 6.607155,
+    "question": "画面里有哪些物体？",
+    "limit": 96
+   },
+   {
+    "clip": "Big_Buck_Bunny_720_10s_10MB.mp4",
+    "at": 6.998682,
+    "question": "What is the main subject of this video?",
+    "limit": 96
+   },
+   {
+    "clip": "p856973.mp4",
+    "at": 7.534628,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 224
+   },
+   {
+    "clip": "p854925.mp4",
+    "at": 8.753897,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 192
+   },
+   {
+    "clip": "pedestrians.avi",
+    "at": 9.125225,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "p857195.mp4",
+    "at": 9.143702,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 192
+   },
+   {
+    "clip": "p3209828.mp4",
+    "at": 9.436181,
+    "question": "请简短概括视频内容。",
+    "limit": 80
+   },
+   {
+    "clip": "p3752531.mp4",
+    "at": 10.114078,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 256
+   }
+  ]
+ }
+]
