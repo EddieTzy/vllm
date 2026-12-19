@@ -1,0 +1,119 @@
+t0.json.gz [('PROCESS', 1, 3.8), ('aten::contiguous', 28, 1.21), ('aten::copy_', 58, 1.66), ('STEP', 3, 55.73), ('VISION', 1, 23.79), ('VATTN', 27, 14.45), ('VMLP', 27, 3.66)]
+{'lm': 27.634, 'other': 0.871, 'attn': 1.418, 'contig': 0.144, 'rope': 0.142, 'flash': 1.084, 'mlp': 3.043, 'rest': 1.75}
+mlp 27 1.864 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_64x3_tn_align8>(cutlass_80_tensoro
+flash 27 1.084 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+mlp 27 1.031 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+attn 27 1.006 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+attn 27 0.412 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_64x4_tn_align8>(cutlass_80_tensorop
+other 58 0.284 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+other 4 0.24 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+other 5 0.202 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_64x4_tn_align8>(cutlass_80_tensorop
+contig 27 0.144 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+rope 27 0.142 rotary_kernel
+mlp 27 0.138 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 55 0.108 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+mlp 27 0.01 Memset (Device)
+other 4 0.009 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.009 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 2 0.006 void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<a
+other 1 0.005 _bilinear_pos_embed_kernel
+other 1 0.003 _fused_mm_input_norm_kernel
+t1.json.gz [('PROCESS', 1, 85.14), ('aten::contiguous', 28, 3.03), ('aten::copy_', 58, 10.04), ('STEP', 3, 60.88), ('VISION', 1, 23.38), ('VATTN', 27, 13.89), ('VMLP', 27, 3.33)]
+{'lm': 278.491, 'other': 12.925, 'attn': 18.851, 'contig': 4.665, 'rope': 4.256, 'flash': 268.887, 'mlp': 43.079, 'rest': 1.797}
+flash 27 268.887 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+attn 54 18.851 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 18.286 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 17.818 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 6.976 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+contig 27 4.665 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+rope 27 4.256 rotary_kernel
+other 55 4.241 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+other 58 2.8 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+other 5 2.76 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+other 4 2.635 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+other 1 0.224 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 4 0.141 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.037 _bilinear_pos_embed_kernel
+other 1 0.032 _fused_mm_input_norm_kernel
+other 1 0.025 Memcpy DtoD (Device -> Device)
+other 2 0.013 Memcpy HtoD (Pinned -> Device)
+other 2 0.01 void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<a
+t2.json.gz [('PROCESS', 1, 319.64), ('aten::contiguous', 28, 11.42), ('aten::copy_', 58, 31.67), ('STEP', 3, 55.8), ('VISION', 1, 22.07), ('VATTN', 27, 13.16), ('VMLP', 27, 3.15)]
+{'lm': 867.953, 'other': 41.339, 'attn': 52.769, 'contig': 12.184, 'rope': 15.101, 'flash': 1853.637, 'mlp': 114.63, 'rest': 1.793}
+flash 27 1853.637 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+mlp 27 47.96 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 47.184 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+attn 27 37.975 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 19.486 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 55 15.148 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+rope 27 15.101 rotary_kernel
+attn 27 14.794 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+other 8 12.667 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+contig 27 12.184 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+other 58 11.014 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+other 1 0.733 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+other 1 0.695 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 4 0.611 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.195 Memcpy DtoD (Device -> Device)
+other 1 0.135 _fused_mm_input_norm_kernel
+other 1 0.088 _bilinear_pos_embed_kernel
+other 2 0.033 Memcpy HtoD (Pinned -> Device)
+t3.json.gz [('PROCESS', 1, 23.63), ('aten::contiguous', 28, 2.34), ('aten::copy_', 60, 3.79), ('STEP', 3, 53.66), ('VISION', 1, 21.05), ('VATTN', 27, 12.64), ('VMLP', 27, 2.92)]
+{'lm': 106.871, 'other': 4.673, 'attn': 7.871, 'contig': 0.891, 'rope': 0.794, 'flash': 4.129, 'mlp': 15.122, 'rest': 1.755}
+mlp 54 13.832 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+attn 54 7.871 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+flash 27 4.129 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+other 9 2.114 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 1.29 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 55 1.279 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+other 58 1.126 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+contig 27 0.891 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+rope 27 0.794 rotary_kernel
+other 1 0.072 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 4 0.033 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.015 _bilinear_pos_embed_kernel
+other 1 0.009 _fused_mm_input_norm_kernel
+other 2 0.008 Memcpy HtoD (Pinned -> Device)
+other 1 0.007 Memcpy DtoD (Device -> Device)
+other 2 0.006 void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_kernel_impl<a
+other 4 0.004 Memset (Device)
+t4.json.gz [('PROCESS', 1, 416.45), ('aten::contiguous', 28, 109.28), ('aten::copy_', 60, 130.04), ('STEP', 3, 133.03), ('VISION', 1, 25.53), ('VATTN', 27, 15.16), ('VMLP', 27, 3.34)]
+{'lm': 652.035, 'other': 32.209, 'attn': 41.344, 'contig': 9.652, 'rope': 10.869, 'flash': 163.274, 'mlp': 89.267, 'rest': 1.783}
+flash 27 163.274 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+mlp 27 37.204 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 36.954 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+attn 27 30.005 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 15.109 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 55 11.561 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+attn 27 11.339 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+rope 27 10.869 rotary_kernel
+other 8 10.045 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+contig 27 9.652 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+other 58 8.71 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+other 1 0.55 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+other 1 0.537 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 4 0.445 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.149 Memcpy DtoD (Device -> Device)
+other 1 0.106 _fused_mm_input_norm_kernel
+other 1 0.065 _bilinear_pos_embed_kernel
+other 2 0.026 Memcpy HtoD (Pinned -> Device)
+t5.json.gz [('PROCESS', 1, 332.31), ('aten::contiguous', 28, 58.1), ('aten::copy_', 60, 71.3), ('STEP', 3, 68.5), ('VISION', 1, 25.01), ('VATTN', 27, 15.09), ('VMLP', 27, 3.58)]
+{'lm': 589.0, 'other': 27.904, 'attn': 35.908, 'contig': 8.514, 'rope': 9.233, 'flash': 14.714, 'mlp': 78.67, 'rest': 1.782}
+mlp 27 32.864 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+mlp 27 32.661 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+attn 27 26.198 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+flash 27 14.714 void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<96, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_
+mlp 27 13.145 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 55 9.778 void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*
+attn 27 9.709 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+rope 27 9.233 rotary_kernel
+other 8 8.955 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensoro
+contig 27 8.514 void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_
+other 58 7.562 void at::native::(anonymous namespace)::vectorized_layer_norm_kernel<c10::BFloat16, float, false>(int, float, 
+other 1 0.488 void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x256_32x3_tn_align8>(cutlass_80_tensoro
+other 1 0.461 void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::Opaq
+other 4 0.373 void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::
+other 1 0.112 Memcpy DtoD (Device -> Device)
+other 1 0.081 _fused_mm_input_norm_kernel
+other 1 0.058 _bilinear_pos_embed_kernel
+other 2 0.022 Memcpy HtoD (Pinned -> Device)
