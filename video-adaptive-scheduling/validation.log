@@ -1,0 +1,15 @@
+A40 225 requests 41458 client events
+F40 225 requests 46956 client events
+D40 225 requests 46980 client events
+Z50 225 requests 46936 client events
+X50 225 requests 46885 client events
+X60 225 requests 46486 client events
+X70 225 requests 46775 client events
+A40 module digests and trace files verified
+F40 module digests and trace files verified
+D40 module digests and trace files verified
+Z50 module digests and trace files verified
+X50 module digests and trace files verified
+X60 module digests and trace files verified
+X70 module digests and trace files verified
+100000 integer causal-cap checks passed

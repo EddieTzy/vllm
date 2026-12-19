@@ -1,0 +1,32 @@
+test0.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2271 ticks skipping at least one decode 7346 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test1.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test2.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test3.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test4.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test5.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 0 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test6.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 3 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings
+test7.out
+base 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 2110 ticks skipping at least one decode 6926 request-tick misses 0 max later admissions before a request
+paced 2732 requests {'anchor': 32, 'multi': 820, 'text': 1652, 'single': 228} 0 ticks skipping at least one decode 0 request-tick misses 6 max later admissions before a request
+identical text-only admission, first token and completion ticks across four settings

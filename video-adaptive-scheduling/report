@@ -1,0 +1,15 @@
+set -eu
+arms='A40 F40 D40 Z50 X50 X60 X70'
+probe='Z50 X50 X60 X70'
+python inspect_http.py $arms >summary.log
+python summary_http.py $arms >http.md
+python timeline.py $arms
+python join_steps.py $probe >step-alignment.log
+python cost.py $probe >continuation.log
+python fair.py $probe >fairness.md
+python paired.py F40 D40 Z50 X50 Z50 X60 Z50 X70 >sensitivity.csv
+python plot.py F40 D40 Z50 X50 Z50 X60 Z50 X70
+python validate_http.py $arms
+python causal_check.py
+python record_cpu.py test4.out test5.out test6.out test7.out b64.out >cpu.md
+python validate_replay.py test*.out >checks.txt

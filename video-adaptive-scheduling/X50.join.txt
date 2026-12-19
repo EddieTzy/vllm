@@ -1,0 +1,8 @@
+X50 229 linked requests including warmup, 7998 steps
+misses within sampled sequence 0 max later admissions 2
+text 39 wait mean, P95 and max 21.17 279.286 293.964 later admissions 0 encoder computations 0
+single 26 wait mean, P95 and max 108.37 782.185 792.842 later admissions 0 encoder computations 24
+double 26 wait mean, P95 and max 349.49 1037.108 3447.091 later admissions 1 encoder computations 51
+triple 13 wait mean, P95 and max 121.99 584.253 584.253 later admissions 0 encoder computations 38
+multi 39 wait mean, P95 and max 273.66 1037.108 3447.091 later admissions 1 encoder computations 89
+gaps 118 with overlapping encoder steps 87 multiple completions 3

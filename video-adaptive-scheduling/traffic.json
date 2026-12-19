@@ -1,0 +1,2093 @@
+[
+ {
+  "kind": "warm",
+  "c": 4,
+  "rate": 12,
+  "requests": [
+   {
+    "at": 0,
+    "question": "请简短概括视频内容。",
+    "limit": 80,
+    "clips": [
+     "Moments01.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.058195,
+    "question": "What is the main subject of this video?",
+    "limit": 96,
+    "clips": [
+     "Moments03.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.084094,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 64,
+    "clips": [
+     "ssv202.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.162565,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 128,
+    "clips": [
+     "sample_demo_1.mp4"
+    ],
+    "type": "single"
+   }
+  ]
+ },
+ {
+  "kind": "large",
+  "c": 16,
+  "rate": 12,
+  "requests": [
+   {
+    "at": 0,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 384,
+    "clips": [
+     "p856973.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.0992,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 320,
+    "clips": [
+     "p857136.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.174955,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 512,
+    "clips": [
+     "p854008.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.317757,
+    "question": "What is the main subject of this video?",
+    "limit": 512,
+    "clips": [
+     "p854925.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.327197,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 384,
+    "clips": [
+     "p856309.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.343138,
+    "question": "请简短概括视频内容。",
+    "limit": 512,
+    "clips": [
+     "p855633.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.382795,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 320,
+    "clips": [
+     "p855029.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.401211,
+    "question": "画面里有哪些物体？",
+    "limit": 512,
+    "clips": [
+     "p852038.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.443783,
+    "question": "What is the main subject of this video?",
+    "limit": 320,
+    "clips": [
+     "p854700.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.673253,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 512,
+    "clips": [
+     "p3015493.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.739023,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 320,
+    "clips": [
+     "draw.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.825748,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 320,
+    "clips": [
+     "p857195.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.910031,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 512,
+    "clips": [
+     "p856356.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.949135,
+    "question": "What is the main subject of this video?",
+    "limit": 384,
+    "clips": [
+     "p3135811.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.984354,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "pedestrians.avi"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.118493,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 320,
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.286965,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 320,
+    "clips": [
+     "p853870.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.3217,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 448,
+    "clips": [
+     "p857134.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.38342,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 448,
+    "clips": [
+     "p3015510.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.385836,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 384,
+    "clips": [
+     "p3752531.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.396844,
+    "question": "画面里有哪些物体？",
+    "limit": 384,
+    "clips": [
+     "p857251.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.475018,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 384,
+    "clips": [
+     "p3045163.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.664633,
+    "question": "画面里有哪些物体？",
+    "limit": 384,
+    "clips": [
+     "p3209828.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.78082,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 448,
+    "clips": [
+     "Big_Buck_Bunny_720_10s_10MB.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.907518,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 320,
+    "clips": [
+     "p853919.mp4"
+    ],
+    "type": "single"
+   }
+  ]
+ },
+ {
+  "kind": "compete",
+  "c": 4,
+  "requests": [
+   {
+    "clips": [
+     "p857251.mp4"
+    ],
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "at": 0.0,
+    "limit": 448,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "ssv213.webm",
+     "p3015493.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 0.21279,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "Big_Buck_Bunny_720_10s_10MB.mp4"
+    ],
+    "question": "Suggest a search query that would retrieve this video.",
+    "at": 0.895825,
+    "limit": 384,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "ssv214.webm",
+     "p853919.mp4",
+     "ssv206.webm"
+    ],
+    "question": "Compare the videos in order, explaining the main action in each.",
+    "at": 1.345661,
+    "limit": 256,
+    "type": "triple"
+   },
+   {
+    "clips": [
+     "ssv208.webm",
+     "p853870.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 1.39696,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate?",
+    "at": 1.651843,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p852038.mp4"
+    ],
+    "question": "Give this clip a short, descriptive title.",
+    "at": 1.968372,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3045163.mp4"
+    ],
+    "question": "画面里有哪些物体？",
+    "at": 2.061544,
+    "limit": 512,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long? How can I tell if an avocado is ripe?",
+    "at": 2.076278,
+    "limit": 448,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 2.225271,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "给我一个适合两个人的家常晚餐菜单和简单步骤。",
+    "at": 2.513501,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "给我一个适合两个人的家常晚餐菜单和简单步骤。 给我一个适合两个人的家常晚餐菜单和简单步骤。",
+    "at": 2.517523,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments11.mp4",
+     "p857251.mp4"
+    ],
+    "question": "Compare the videos in order, explaining the main action in each.",
+    "at": 3.541898,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "sample_demo_3.mp4"
+    ],
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "at": 4.053799,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "draw.mp4",
+     "Big_Buck_Bunny_720_10s_10MB.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 4.502191,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "p853919.mp4",
+     "Moments14.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 4.529533,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate? Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 4.598067,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "ssv214.webm",
+     "p3209828.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 4.639314,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "ssv204.webm",
+     "Moments09.mp4",
+     "p854008.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 4.947792,
+    "limit": 256,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "给我一个适合两个人的家常晚餐菜单和简单步骤。",
+    "at": 5.573895,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "at": 5.586904,
+    "limit": 448,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 Why does tea taste bitter after steeping too long?",
+    "at": 5.662659,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments19.mp4",
+     "p854008.mp4",
+     "p854700.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 5.864883,
+    "limit": 384,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 How can I tell if an avocado is ripe?",
+    "at": 7.245882,
+    "limit": 448,
+    "type": "text"
+   }
+  ],
+  "rate": 4
+ },
+ {
+  "kind": "compete",
+  "c": 8,
+  "requests": [
+   {
+    "clips": [
+     "Moments07.mp4"
+    ],
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "at": 0.0,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3015493.mp4",
+     "ssv202.webm"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 0.157746,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "ssv214.webm",
+     "p854925.mp4"
+    ],
+    "question": "Compare the videos in order, explaining the main action in each.",
+    "at": 0.310652,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "p854925.mp4",
+     "ssv219.webm"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 0.506199,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "p3209828.mp4",
+     "ssv207.webm"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 0.538487,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate? How can I tell if an avocado is ripe?",
+    "at": 0.627992,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "draw.mp4",
+     "ssv212.webm"
+    ],
+    "question": "Which of these videos has the most movement? Cite specific details.",
+    "at": 0.644856,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "p857195.mp4"
+    ],
+    "question": "Suggest a search query that would retrieve this video.",
+    "at": 0.736559,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "Moments11.mp4",
+     "Moments00.mp4",
+     "p857136.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 0.999299,
+    "limit": 448,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate? Compare a binary tree and a linked list. Give an example of each.",
+    "at": 1.023521,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "draw.mp4"
+    ],
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "at": 1.202934,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "How can I tell if an avocado is ripe? Compare a binary tree and a linked list. Give an example of each.",
+    "at": 1.23594,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p857134.mp4",
+     "Moments10.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 1.531013,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 请给我讲一下地球四季形成的原因和南北半球季节相反的原因。",
+    "at": 1.561874,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments19.mp4",
+     "p3135811.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 1.569725,
+    "limit": 320,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "ssv207.webm"
+    ],
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "at": 1.581614,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long? Compare a binary tree and a linked list. Give an example of each.",
+    "at": 1.607845,
+    "limit": 448,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "ssv204.webm",
+     "ssv205.webm",
+     "p3135811.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 1.75601,
+    "limit": 320,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 1.756106,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "question": "Give this clip a short, descriptive title.",
+    "at": 1.867053,
+    "limit": 512,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "简述大语言模型推理中的 prefill 和 decode。",
+    "at": 2.024551,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "question": "画面里有哪些物体？",
+    "at": 2.299692,
+    "limit": 512,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "ssv203.webm",
+     "p853870.mp4",
+     "Moments03.mp4"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 2.486319,
+    "limit": 384,
+    "type": "triple"
+   },
+   {
+    "clips": [
+     "Moments00.mp4"
+    ],
+    "question": "Give this clip a short, descriptive title.",
+    "at": 2.624552,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3015493.mp4",
+     "ssv209.webm",
+     "p854925.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 2.794968,
+    "limit": 320,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "给我一个适合两个人的家常晚餐菜单和简单步骤。 请给我讲一下地球四季形成的原因和南北半球季节相反的原因。",
+    "at": 2.807809,
+    "limit": 448,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate?",
+    "at": 2.825738,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "pedestrians.avi"
+    ],
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "at": 3.047048,
+    "limit": 512,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "简述大语言模型推理中的 prefill 和 decode。 给我一个适合两个人的家常晚餐菜单和简单步骤。",
+    "at": 3.561736,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate? How do I maintain a bicycle in a rainy climate?",
+    "at": 3.56227,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "How can I tell if an avocado is ripe?",
+    "at": 3.670282,
+    "limit": 448,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p855633.mp4",
+     "p856356.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 3.692672,
+    "limit": 256,
+    "type": "double"
+   }
+  ],
+  "rate": 7
+ },
+ {
+  "kind": "compete",
+  "c": 16,
+  "requests": [
+   {
+    "clips": [
+     "p854925.mp4"
+    ],
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "at": 0.0,
+    "limit": 448,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "How can I tell if an avocado is ripe?",
+    "at": 0.056908,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments03.mp4"
+    ],
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "at": 0.180825,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p856309.mp4",
+     "p855029.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 0.296458,
+    "limit": 320,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 How do I maintain a bicycle in a rainy climate?",
+    "at": 0.500562,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "at": 0.615587,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3195394.mp4",
+     "Moments03.mp4"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 0.761244,
+    "limit": 512,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "question": "请简短概括视频内容。",
+    "at": 0.981491,
+    "limit": 512,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "Why do we see rainbows? Explain it in a couple of sentences. Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 1.050629,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "简述大语言模型推理中的 prefill 和 decode。 请给我讲一下地球四季形成的原因和南北半球季节相反的原因。",
+    "at": 1.069765,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p857251.mp4",
+     "ssv200.webm"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 1.101048,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "pedestrians.avi"
+    ],
+    "question": "画面里有哪些物体？",
+    "at": 1.103121,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3752531.mp4"
+    ],
+    "question": "Give this clip a short, descriptive title.",
+    "at": 1.222552,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 1.30206,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "at": 1.358185,
+    "limit": 384,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "How do I maintain a bicycle in a rainy climate? Compare a binary tree and a linked list. Give an example of each.",
+    "at": 1.482791,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p3015510.mp4"
+    ],
+    "question": "请简短概括视频内容。",
+    "at": 1.593447,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "ssv215.webm",
+     "p857136.mp4"
+    ],
+    "question": "Which of these videos has the most movement? Cite specific details.",
+    "at": 1.59394,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "Moments15.mp4",
+     "p3195394.mp4"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 1.732209,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "ssv207.webm",
+     "p855633.mp4"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 1.750755,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 1.803322,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Big_Buck_Bunny_720_10s_10MB.mp4",
+     "draw.mp4",
+     "ssv204.webm"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 1.809801,
+    "limit": 448,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 1.878191,
+    "limit": 448,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p854925.mp4",
+     "p3015493.mp4",
+     "ssv200.webm"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 1.890056,
+    "limit": 320,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 1.923787,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "Why do we see rainbows? Explain it in a couple of sentences. Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 1.931149,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "Moments16.mp4",
+     "ssv202.webm",
+     "p856973.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 1.988036,
+    "limit": 384,
+    "type": "triple"
+   },
+   {
+    "clips": [
+     "Moments12.mp4"
+    ],
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "at": 2.218957,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [],
+    "question": "Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 2.236918,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p855029.mp4",
+     "Moments15.mp4"
+    ],
+    "question": "每段视频里分别有什么？按顺序描述主要动作和场景。",
+    "at": 2.263717,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "draw.mp4",
+     "p857195.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 2.298844,
+    "limit": 384,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "请给我讲一下地球四季形成的原因和南北半球季节相反的原因。 Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 2.339759,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "sample_demo_1.mp4",
+     "p3135811.mp4"
+    ],
+    "question": "找出这几段视频之间最明显的差异，分别说明。",
+    "at": 2.711875,
+    "limit": 256,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 2.91977,
+    "limit": 320,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "ssv204.webm"
+    ],
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "at": 2.959009,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "ssv205.webm",
+     "p855029.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 3.175171,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "Moments19.mp4",
+     "p857134.mp4",
+     "p853919.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 3.193283,
+    "limit": 384,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "How can I tell if an avocado is ripe?",
+    "at": 3.193485,
+    "limit": 256,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "ssv204.webm"
+    ],
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "at": 3.411623,
+    "limit": 256,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p853870.mp4"
+    ],
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "at": 3.440752,
+    "limit": 320,
+    "type": "single"
+   },
+   {
+    "clips": [
+     "p3045163.mp4",
+     "p856309.mp4"
+    ],
+    "question": "Which of these videos has the most movement? Cite specific details.",
+    "at": 3.755735,
+    "limit": 512,
+    "type": "double"
+   },
+   {
+    "clips": [
+     "ssv216.webm",
+     "p3195394.mp4",
+     "Moments12.mp4"
+    ],
+    "question": "What changes between these clips? Give each one an informative title.",
+    "at": 3.79379,
+    "limit": 320,
+    "type": "triple"
+   },
+   {
+    "clips": [
+     "sample_demo_1.mp4",
+     "Big_Buck_Bunny_720_10s_10MB.mp4"
+    ],
+    "question": "What is similar about the scenes across the videos?",
+    "at": 3.89659,
+    "limit": 448,
+    "type": "double"
+   },
+   {
+    "clips": [],
+    "question": "Why do we see rainbows? Explain it in a couple of sentences.",
+    "at": 4.011203,
+    "limit": 384,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "Compare a binary tree and a linked list. Give an example of each. 请给我讲一下地球四季形成的原因和南北半球季节相反的原因。",
+    "at": 4.291916,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [
+     "p3015510.mp4",
+     "p853919.mp4",
+     "p856356.mp4"
+    ],
+    "question": "Compare the videos in order, explaining the main action in each.",
+    "at": 4.369545,
+    "limit": 256,
+    "type": "triple"
+   },
+   {
+    "clips": [],
+    "question": "Compare a binary tree and a linked list. Give an example of each.",
+    "at": 4.372852,
+    "limit": 512,
+    "type": "text"
+   },
+   {
+    "clips": [],
+    "question": "Why does tea taste bitter after steeping too long?",
+    "at": 4.41324,
+    "limit": 384,
+    "type": "text"
+   }
+  ],
+  "rate": 12
+ },
+ {
+  "kind": "mix",
+  "c": 4,
+  "rate": 5,
+  "requests": [
+   {
+    "at": 0,
+    "question": "画面里有哪些物体？",
+    "limit": 384,
+    "clips": [
+     "pedestrians.avi"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.243564,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 320,
+    "clips": [
+     "p855633.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.318484,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 448,
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.36911,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 512,
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.425885,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 448,
+    "clips": [
+     "p856356.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.78786,
+    "question": "请简短概括视频内容。",
+    "limit": 384,
+    "clips": [
+     "p856973.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.76275,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 448,
+    "clips": [
+     "Moments14.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.581046,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "Moments04.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.151442,
+    "question": "画面里有哪些物体？",
+    "limit": 320,
+    "clips": [
+     "Moments09.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.226529,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "p855029.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.902164,
+    "question": "画面里有哪些物体？",
+    "limit": 448,
+    "clips": [
+     "p3015493.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.918412,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 384,
+    "clips": [
+     "Moments16.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 4.340151,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 448,
+    "clips": [
+     "Moments15.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 4.409459,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "ssv215.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 4.964697,
+    "question": "请简短概括视频内容。",
+    "limit": 448,
+    "clips": [
+     "ssv218.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.053884,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 384,
+    "clips": [
+     "ssv203.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.138601,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 448,
+    "clips": [
+     "ssv212.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.273732,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 512,
+    "clips": [
+     "Moments12.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.392396,
+    "question": "请简短概括视频内容。",
+    "limit": 320,
+    "clips": [
+     "ssv217.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.586874,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "Moments08.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 5.613758,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 320,
+    "clips": [
+     "ssv200.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 6.127302,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 448,
+    "clips": [
+     "Moments05.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 6.159709,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 320,
+    "clips": [
+     "ssv211.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 6.307853,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 448,
+    "clips": [
+     "p3209828.mp4"
+    ],
+    "type": "single"
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 8,
+  "rate": 8,
+  "requests": [
+   {
+    "at": 0,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 384,
+    "clips": [
+     "p3195394.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.002303,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "p3015510.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.016461,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 512,
+    "clips": [
+     "ssv207.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.040903,
+    "question": "请简短概括视频内容。",
+    "limit": 512,
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.107735,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 384,
+    "clips": [
+     "Moments02.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.218056,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 384,
+    "clips": [
+     "Moments17.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.31348,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 320,
+    "clips": [
+     "ssv201.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.374697,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "ssv214.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.644942,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 512,
+    "clips": [
+     "ssv206.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.706421,
+    "question": "What is the main subject of this video?",
+    "limit": 448,
+    "clips": [
+     "p3015493.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.708273,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 384,
+    "clips": [
+     "p856309.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.714953,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 448,
+    "clips": [
+     "p853870.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.995114,
+    "question": "请简短概括视频内容。",
+    "limit": 384,
+    "clips": [
+     "p856973.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.997137,
+    "question": "请简短概括视频内容。",
+    "limit": 512,
+    "clips": [
+     "Moments05.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.26812,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 448,
+    "clips": [
+     "p3045163.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.43637,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 448,
+    "clips": [
+     "p856356.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.84748,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 320,
+    "clips": [
+     "Moments15.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.930741,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 384,
+    "clips": [
+     "ssv219.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.072845,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 320,
+    "clips": [
+     "Moments04.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.083795,
+    "question": "Describe the setting and the main activity for a viewer who cannot see the video.",
+    "limit": 320,
+    "clips": [
+     "ssv211.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.156746,
+    "question": "What is the main subject of this video?",
+    "limit": 448,
+    "clips": [
+     "Moments09.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.163166,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 448,
+    "clips": [
+     "p857251.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.385416,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 384,
+    "clips": [
+     "p3209828.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.403456,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 512,
+    "clips": [
+     "ssv205.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.6736,
+    "question": "What is the main subject of this video?",
+    "limit": 448,
+    "clips": [
+     "ssv212.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.823761,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 448,
+    "clips": [
+     "Moments13.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.888554,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 512,
+    "clips": [
+     "Moments18.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.998267,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 384,
+    "clips": [
+     "ssv217.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.039481,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 512,
+    "clips": [
+     "Moments16.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.237413,
+    "question": "请简短概括视频内容。",
+    "limit": 448,
+    "clips": [
+     "Moments00.mp4"
+    ],
+    "type": "single"
+   }
+  ]
+ },
+ {
+  "kind": "mix",
+  "c": 16,
+  "rate": 14,
+  "requests": [
+   {
+    "at": 0,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 384,
+    "clips": [
+     "p857251.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.081941,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 512,
+    "clips": [
+     "Moments02.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.101236,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 448,
+    "clips": [
+     "p853870.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.140427,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 448,
+    "clips": [
+     "Moments09.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.172989,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 448,
+    "clips": [
+     "Moments00.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.196175,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 448,
+    "clips": [
+     "p3045163.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.477568,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 384,
+    "clips": [
+     "pedestrians.avi"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.561063,
+    "question": "请简短概括视频内容。",
+    "limit": 320,
+    "clips": [
+     "Moments04.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.566566,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 320,
+    "clips": [
+     "p856309.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.575792,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "Moments11.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.631416,
+    "question": "请简短概括视频内容。",
+    "limit": 384,
+    "clips": [
+     "Moments13.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 0.823199,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 320,
+    "clips": [
+     "sample_video_2.avi"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.013468,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 512,
+    "clips": [
+     "p856973.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.23676,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 512,
+    "clips": [
+     "ssv216.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.265705,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 448,
+    "clips": [
+     "Moments08.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.52296,
+    "question": "What is the main subject of this video?",
+    "limit": 384,
+    "clips": [
+     "p3752531.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.565172,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 512,
+    "clips": [
+     "p855029.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.684054,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 320,
+    "clips": [
+     "ssv200.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.712232,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "ssv201.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.753467,
+    "question": "What changes between the beginning and the end? Describe the progression in chronological order.",
+    "limit": 448,
+    "clips": [
+     "Moments07.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.827122,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 320,
+    "clips": [
+     "ssv219.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 1.882303,
+    "question": "请简短概括视频内容。",
+    "limit": 320,
+    "clips": [
+     "p3015510.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.008761,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 384,
+    "clips": [
+     "Moments18.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.016186,
+    "question": "画面里有哪些物体？",
+    "limit": 512,
+    "clips": [
+     "ssv205.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.016361,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "Moments16.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.024082,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 320,
+    "clips": [
+     "p852038.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.024984,
+    "question": "Is the camera moving? Explain briefly what you can see.",
+    "limit": 320,
+    "clips": [
+     "Moments17.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.053393,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 384,
+    "clips": [
+     "ssv209.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.074007,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 448,
+    "clips": [
+     "ssv210.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.190703,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 448,
+    "clips": [
+     "draw.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.346876,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 384,
+    "clips": [
+     "Moments10.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.348053,
+    "question": "这段视频适合配什么样的解说？写一段自然的中文旁白。",
+    "limit": 320,
+    "clips": [
+     "p857195.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.441713,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 320,
+    "clips": [
+     "ssv203.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.567242,
+    "question": "What is the main subject of this video?",
+    "limit": 448,
+    "clips": [
+     "ssv207.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.576717,
+    "question": "请简短概括视频内容。",
+    "limit": 512,
+    "clips": [
+     "p857134.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.663339,
+    "question": "请简短概括视频内容。",
+    "limit": 448,
+    "clips": [
+     "Moments14.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.663471,
+    "question": "Give this clip a short, descriptive title.",
+    "limit": 320,
+    "clips": [
+     "ssv211.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.840699,
+    "question": "请简短概括视频内容。",
+    "limit": 512,
+    "clips": [
+     "ssv204.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 2.974337,
+    "question": "视频中最引人注意的动作是什么？为什么？",
+    "limit": 384,
+    "clips": [
+     "Moments05.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.089475,
+    "question": "Write a detailed shot description for a film editor, including movement, lighting, composition, and any transitions. Stick to visible evidence.",
+    "limit": 384,
+    "clips": [
+     "ssv206.webm"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.189071,
+    "question": "请分别描述前景和背景，说明镜头运动以及画面随时间发生的变化，不要猜测看不见的细节。",
+    "limit": 448,
+    "clips": [
+     "p854008.mp4"
+    ],
+    "type": "single"
+   },
+   {
+    "at": 3.202232,
+    "question": "Suggest a search query that would retrieve this video.",
+    "limit": 320,
+    "clips": [
+     "ssv217.webm"
+    ],
+    "type": "single"
+   }
+  ]
+ }
+]

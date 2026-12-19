@@ -1,0 +1,6 @@
+set -eu
+# Reassemble experiment dependencies in this directory after downloading the record.
+git -C "$1" show 3af0e73ca639945b7541d63de41e4beb8b889eb8:vllm/model_executor/models/qwen3_vl.py >qwen3_vl.py
+cp ../video-streaming-checks/holdout.json .
+cp ../poisson-video/meta.txt .
+python traffic.py

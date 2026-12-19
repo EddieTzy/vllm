@@ -1,0 +1,39 @@
+# Must be run from the directory containing the q3vl-profile working tree. Requires an idle device.
+set -eu
+cd q3vl-profile
+d=adaptive
+p=/study/ipc/.venv/lib/python3.13/site-packages/vllm
+container=adaptive-qwen3vl-trial
+for tag in "$@"; do
+    test ! -e "$d/$tag.log"
+    test "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)" -lt 1000
+    options=()
+    mods=()
+    if [[ $tag != A* ]];then mods+=(-v "$PWD/guard/final.py:$p/multimodal/video_decoders/opencv.py:ro"); fi
+    if [[ $tag == D* || $tag == P* ]];then options+=(--scheduler-cls pacing.PacedAsync);fi
+    if [[ $tag == P* ]];then mods=();fi
+    case "$tag" in
+        D5*|P5*) options=(--scheduler-cls pacing6.PacedAsync);;
+        X6*) options=(--scheduler-cls watch6.Observe); mods+=(-e TRACE_RUN="$tag");;
+        Z5*) options=(--scheduler-cls watch6.ObserveBase); mods+=(-e TRACE_RUN="$tag");;
+    esac
+    sha256sum "$d/pacing6.py" "$d/watch6.py" "$d/qwen3_vl.py" "$d/pacing.py" guard/final.py "$d/traffic.json" ipc/.venv/lib/python3.13/site-packages/vllm/v1/core/sched/scheduler.py >"$d/$tag.sha"
+    sudo docker run --rm --name "$container" --gpus device=0 --network none --shm-size 16g -v "$PWD/adaptive/qwen3_vl.py:$p/model_executor/models/qwen3_vl.py:ro" -v "$PWD/latest/sparse_mla_attention.py:$p/model_executor/layers/attention/sparse_mla_attention.py:ro" -v "$PWD:/study" -v "$PWD/cache:/root/.cache" "${mods[@]}" -e PYTHONPATH=/study/adaptive -e VIRTUAL_ENV=/study/ipc/.venv -e PATH=/study/ipc/.venv/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin -e HF_HUB_OFFLINE=1 -e VLLM_NO_USAGE_STATS=1 -e LD_LIBRARY_PATH=/usr/local/cuda-13.2/compat:/opt/vllm-omni-cudnn/nvidia/cudnn/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 -e VLLM_PLUGINS= --entrypoint /study/ipc/.venv/bin/vllm local/omni-profile:cu132-vllm035 serve /study/model --host 127.0.0.1 --allowed-local-media-path /study/field/clips "${options[@]}" >"$d/$tag.log" 2>&1 &
+    pid=$!
+    trap 'sudo docker stop -t 20 "$container" || true' EXIT
+    for i in {1..360};do
+        if grep -qs 'Application startup complete' "$d/$tag.log";then break;fi
+        if ! kill -0 "$pid" 2>/dev/null;then tail -c1400 "$d/$tag.log"; exit 1;fi
+        sleep 1
+    done
+    grep -qs 'Application startup complete' "$d/$tag.log"
+    sudo docker exec "$container" python -u /study/adaptive/client_extra.py >"$d/$tag.jsonl" 2>"$d/$tag.err"
+    if [[ $tag = X* || $tag = Z* ]];then
+        sudo docker exec "$container" sh -c "chmod 644 /study/adaptive/$tag.steps"
+    fi
+    sudo docker stop -t 20 "$container"
+    trap - EXIT
+    wait "$pid" || true
+    grep '"group"' "$d/$tag.jsonl"
+    sleep 2
+done

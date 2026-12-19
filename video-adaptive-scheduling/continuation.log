@@ -1,0 +1,40 @@
+Z50 joined service times for competing groups
+item 1 calls 29 max coupled prefill 8179 median next prefill 518 next return interval median P95 max 306 858 890
+item 2 calls 21 max coupled prefill 8191 median next prefill 4328 next return interval median P95 max 290 531 560
+item 3 calls 7 max coupled prefill 8190 median next prefill 4117 next return interval median P95 max 346 474 474
+largest inter-completion intervals, ms, prefill offsets and lengths, encoder sizes
+4633 1027 [(24177, 8177)] [(2, 12096)]
+4150 890 [(8886, 8177)] [(1, 12768)]
+4404 864 [(13018, 8178)] [(2, 11970)]
+4318 858 [(12049, 8177)] [(1, 12096)]
+4544 847 [(12281, 8178)] [(1, 11970)]
+X50 joined service times for competing groups
+item 1 calls 29 max coupled prefill 64 median next prefill 6 next return interval median P95 max 27 401 409
+item 2 calls 21 max coupled prefill 64 median next prefill 8182 next return interval median P95 max 408 591 593
+item 3 calls 7 max coupled prefill 64 median next prefill 8186 next return interval median P95 max 582 789 789
+largest inter-completion intervals, ms, prefill offsets and lengths, encoder sizes
+4619 789 [(24241, 8177)] []
+4408 608 [(13082, 8178)] []
+4616 593 [(12144, 8177)] []
+4603 591 [(12345, 8179)] []
+4299 587 [(12113, 8177)] []
+X60 joined service times for competing groups
+item 1 calls 28 max coupled prefill 64 median next prefill 12.5 next return interval median P95 max 23 406 406
+item 2 calls 21 max coupled prefill 64 median next prefill 7579 next return interval median P95 max 357 402 404
+item 3 calls 7 max coupled prefill 64 median next prefill 2424 next return interval median P95 max 184 361 361
+largest inter-completion intervals, ms, prefill offsets and lengths, encoder sizes
+5165 521 [(640, 64)] [(0, 660)]
+4545 406 [(64, 8113)] []
+4568 406 [(64, 8113)] []
+4164 404 [(358, 7827)] []
+4160 402 [(358, 7828)] []
+X70 joined service times for competing groups
+item 1 calls 28 max coupled prefill 64 median next prefill 5.5 next return interval median P95 max 24 403 404
+item 2 calls 22 max coupled prefill 64 median next prefill 8177.5 next return interval median P95 max 387 417 443
+item 3 calls 7 max coupled prefill 64 median next prefill 4512 next return interval median P95 max 324 421 421
+largest inter-completion intervals, ms, prefill offsets and lengths, encoder sizes
+5164 531 [(640, 64)] [(0, 660)]
+4616 443 [(2304, 8177)] []
+4377 421 [(1204, 8179)] []
+4442 417 [(634, 8178)] []
+4450 416 [(334, 8177)] []
