@@ -1,0 +1,51 @@
+runs ['3'] req/s, mean/P95 first text ms, mean/P95 completion ms, output tok/s
+C 1 n 46 same input length/output hash 46 46
+A 1.647 334.236 1604.76 607.187 2033.18 40.811
+B 1.756 295.274 1415.74 569.323 1845.47 43.524
+% 6.65 -11.66 -11.78 -6.24 -9.23 6.65
+draw.mp4 mean TTFT 4415.4 3278.1
+pedestrians.avi mean TTFT 2540.8 1897.9
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1604.8 1415.7
+other mean TTFT 158.5 162.6
+C 4 n 184 same input length/output hash 184 148
+A 4.49 521.717 2009.43 835.941 2263.13 111.328
+B 4.922 396.674 1600.9 772.564 2540.27 122.783
+% 9.62 -23.97 -20.33 -7.58 12.25 10.29
+draw.mp4 mean TTFT 4407.4 3305.5
+pedestrians.avi mean TTFT 2684.9 1956.2
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1544.9 1729.0
+other mean TTFT 357.3 261.8
+runs ['4'] req/s, mean/P95 first text ms, mean/P95 completion ms, output tok/s
+C 1 n 46 same input length/output hash 46 46
+A 1.663 328.691 1553.08 601.4 1978.77 41.204
+B 1.796 283.893 1417.58 556.684 1844.1 44.513
+% 8.03 -13.63 -8.72 -7.44 -6.81 8.03
+draw.mp4 mean TTFT 4111.3 3297.4
+pedestrians.avi mean TTFT 2728.6 1928.2
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1553.1 1417.6
+other mean TTFT 156.4 149.2
+C 4 n 184 same input length/output hash 184 151
+A 4.528 515.065 2334.74 832.736 2650.35 112.578
+B 4.937 395.248 1464.34 767.532 2388.71 122.666
+% 9.03 -23.26 -37.28 -7.83 -9.87 8.96
+draw.mp4 mean TTFT 4216.4 3272.5
+pedestrians.avi mean TTFT 2670.4 2007.1
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1581.7 1614.8
+other mean TTFT 354.1 262.5
+runs ['3', '4'] req/s, mean/P95 first text ms, mean/P95 completion ms, output tok/s
+C 1 n 92 same input length/output hash 92 92
+A 1.655 331.463 1604.76 604.293 2033.18 41.006
+B 1.776 289.583 1417.58 563.004 1845.47 44.013
+% 7.33 -12.63 -11.66 -6.83 -9.23 7.33
+draw.mp4 mean TTFT 4263.3 3287.7
+pedestrians.avi mean TTFT 2634.7 1913.0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1578.9 1416.7
+other mean TTFT 157.4 155.9
+C 4 n 368 same input length/output hash 368 299
+A 4.509 518.391 2077.76 834.339 2519.1 111.95
+B 4.929 395.961 1600.9 770.048 2476.61 122.724
+% 9.32 -23.62 -22.95 -7.71 -1.69 9.62
+draw.mp4 mean TTFT 4311.9 3289.0
+pedestrians.avi mean TTFT 2677.6 1981.7
+Big_Buck_Bunny_720_10s_10MB.mp4 mean TTFT 1563.3 1671.9
+other mean TTFT 355.7 262.1

@@ -1,0 +1,33 @@
+from pathlib import Path
+import json,hashlib,os,mmap,gc
+def main():
+    from vllm.multimodal.video_decoders import opencv as op,VideoTargetMetadata,SampledFramesCharge,charging_sampled_frames
+    from vllm.multimodal.video import Qwen3VLVideoBackend as V
+    ref={r["file"]:r for r in (json.loads(l[4:]) for l in Path("/study/latest/pixels.log").read_text().splitlines() if l.startswith("ROW "))}
+    def run(f,deny=False):
+        charges=[]
+        def charge(n):
+            if deny:raise ValueError('over budget')
+            charges.append(n)
+        with charging_sampled_frames(SampledFramesCharge(charge)):
+            x,src,w,g=op.decode_opencv(V,f.read_bytes(),VideoTargetMetadata(-1,2,300),{})
+        assert charges==[x.nbytes]==ref[f.name]["bytes"]
+        assert hashlib.sha256(x).hexdigest()==ref[f.name]["pixel"],f
+        assert isinstance(x.base,mmap.mmap)==(x.nbytes>=32*1024**2)
+        return x.nbytes
+    def mappings():
+        gc.collect()
+        return sum('memfd:vllm-video' in l for l in open('/proc/self/maps'))
+    root=Path('/study/media')
+    fs=sorted(p for p in root.iterdir() if p.suffix in ('.mp4','.avi','.webm') and p.name not in ['trimmed.mp4','Cooking_cake.mp4','karate.mp4'])
+    assert len(fs)==46
+    for f in fs:
+        print(f.name,run(f),flush=True)
+    for _ in range(3):
+        try:run(root/'draw.mp4',True)
+        except ValueError as e:assert str(e)=='over budget'
+        else:raise AssertionError
+        run(root/'Big_Buck_Bunny_720_10s_10MB.mp4')
+        assert mappings()==0
+    print('46/46 RGB and budgets matched. 3 denials followed by mapped decode OK, no retained frame mappings.')
+if __name__=='__main__':main()

@@ -1,0 +1,8 @@
+set -eu
+cd /study/ipc
+export UV_PYTHON_INSTALL_DIR=/study/ipc/python UV_CACHE_DIR=/study/ipc/uv-cache UV_LINK_MODE=hardlink UV_NATIVE_TLS=true
+uv venv --python 3.13 .venv
+.venv/bin/python --version
+wheel=vllm-0.36.0rc1.dev420+ga6768a2ac-cp311-abi3-linux_x86_64.whl
+ln -sf ../latest/main.whl "$wheel"
+uv pip install --python .venv/bin/python "$wheel" 'transformers==5.22.0' 'av==16.1.0' pytest pytest-asyncio --torch-backend cu132

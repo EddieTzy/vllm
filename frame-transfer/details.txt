@@ -1,0 +1,28 @@
+3 (1, 'mix123') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[1.65, 334.24, 1604.76, 607.19, 2033.18, 40.81] [1.76, 295.27, 1415.74, 569.32, 1845.47, 43.52] 6.65 %
+3 (4, 'mix123') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.35, 429.81, 1495.32, 745.88, 1946.15, 105.92] [4.9, 331.93, 1424.9, 700.18, 2336.58, 121.81] 12.59 %
+3 (4, 'mix125') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.43, 562.07, 2077.76, 879.7, 2519.1, 111.75] [4.95, 418.19, 1600.9, 792.94, 2261.28, 123.88] 11.82 %
+3 (4, 'mix237') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.6, 546.3, 1803.86, 855.95, 2045.73, 114.52] [5.02, 379.36, 1454.98, 784.88, 2568.77, 126.26] 9.11 %
+3 (4, 'mix319') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.59, 548.69, 1616.46, 862.23, 2095.52, 113.41] [4.82, 457.21, 2125.27, 812.25, 2476.61, 119.33] 5.03 %
+3 1 large faster 3 of 3 delta sum ms -1969
+3 1 others faster 20 of 43 delta sum ms 177
+3 4 large faster 11 of 12 delta sum ms -6586
+3 4 others faster 78 of 172 delta sum ms -16422
+4 (1, 'mix123') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[1.66, 328.69, 1553.08, 601.4, 1978.77, 41.2] [1.8, 283.89, 1417.58, 556.68, 1844.1, 44.51] 8.03 %
+4 (4, 'mix123') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.28, 440.95, 1672.58, 753.78, 1969.03, 105.33] [4.86, 318.82, 1414.77, 708.58, 2392.19, 119.29] 13.75 %
+4 (4, 'mix125') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.52, 551.97, 2042.3, 881.34, 2309.12, 113.78] [4.91, 465.33, 1446.02, 792.47, 1847.4, 124.62] 8.68 %
+4 (4, 'mix237') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.8, 506.73, 1618.66, 821.13, 2053.79, 118.84] [4.96, 374.93, 1425.25, 786.83, 2603.68, 122.41] 3.46 %
+4 (4, 'mix319') req/s, TTFT mean and P95, completion mean and P95, tok/s
+[4.55, 560.61, 2534.85, 874.69, 2829.17, 113.14] [5.02, 421.91, 2036.92, 782.25, 2388.71, 124.41] 10.16 %
+4 1 large faster 3 of 3 delta sum ms -1750
+4 1 others faster 29 of 43 delta sum ms -311
+4 4 large faster 11 of 12 delta sum ms -6297
+4 4 others faster 98 of 172 delta sum ms -15749

@@ -1,0 +1,20 @@
+1 A n 92 output tokens 2280
+TTFT mean,P50,P95,P99,max 331.46 147.03 1604.76 4415.39 4415.39
+completion mean,P50,P95,P99,max 604.29 400.45 2033.18 4695.86 4695.86
+after first text mean,P50,P95,P99,max 272.83 260.96 398.1 478.64 478.64
+completion >2s, >2.5s, >3s, >4s [5, 4, 3, 2]
+1 B n 92 output tokens 2280
+TTFT mean,P50,P95,P99,max 289.58 144.5 1417.58 3297.4 3297.4
+completion mean,P50,P95,P99,max 563.0 402.6 1845.47 3577.05 3577.05
+after first text mean,P50,P95,P99,max 273.42 262.43 401.41 479.99 479.99
+completion >2s, >2.5s, >3s, >4s [4, 2, 2, 0]
+4 A n 368 output tokens 9137
+TTFT mean,P50,P95,P99,max 518.39 170.68 2077.76 4499.64 4572.51
+completion mean,P50,P95,P99,max 834.34 523.65 2519.1 4785.53 4860.07
+after first text mean,P50,P95,P99,max 315.95 299.1 481.83 566.97 834.15
+completion >2s, >2.5s, >3s, >4s [30, 19, 13, 8]
+4 B n 368 output tokens 9162
+TTFT mean,P50,P95,P99,max 395.96 161.09 1600.9 3330.74 3461.06
+completion mean,P50,P95,P99,max 770.05 509.9 2476.61 3747.46 4299.01
+after first text mean,P50,P95,P99,max 374.09 319.99 913.28 1277.99 1607.31
+completion >2s, >2.5s, >3s, >4s [29, 18, 11, 1]

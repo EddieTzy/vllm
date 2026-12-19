@@ -1,0 +1,20 @@
+set -eu
+L=q3vl-profile/ipc
+for run in "$@";do
+    arm=${run:0:1}
+    ARM=$arm RUN=$run bash "$L/launch13" &
+    pid=$!
+    for n in {1..480};do
+        if grep -qs 'Application startup complete' "$L/server$run.log";then break;fi
+        if ! kill -0 "$pid" 2>/dev/null;then tail -c580 "$L/server$run.log";exit 2;fi
+        sleep 1
+    done
+    trap 'sudo docker stop -t 20 qvlipc' EXIT
+    sudo docker exec qvlipc bash -c 'cd /study/ipc/.venv/lib/python3.13/site-packages; sha256sum vllm/multimodal/video_decoders/opencv.py; python -c "import sys,vllm;print(sys.version);print(vllm.__version__,vllm.__file__)"' >"$L/version$run"
+    sudo docker exec qvlipc python -u /study/ipc/gaps.py >"$L/result$run.log" 2>&1
+    sudo docker stop -t 20 qvlipc
+    trap - EXIT
+    wait "$pid" || true
+    grep GROUP "$L/result$run.log"
+    test "$(grep -c '^REQ ' "$L/result$run.log")" = 192
+done
