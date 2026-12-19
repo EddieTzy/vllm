@@ -2,7 +2,7 @@ import csv,hashlib,statistics
 from collections import defaultdict
 d=defaultdict(lambda:defaultdict(list))
 with open('video.csv','w') as out:
- w=csv.writer(out)
+ w=csv.writer(out,lineterminator="\n")
  w.writerow('file arm in_tokens out_tokens load_ms first_ms full_ms answer_hash'.split())
  for l in open('abvideo.log'):
     if l.startswith('FIRST '):tt=float(l.split()[1])
