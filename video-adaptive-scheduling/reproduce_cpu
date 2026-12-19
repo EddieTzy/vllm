@@ -1,0 +1,12 @@
+# Run inside the study container with the same test dependencies as the initial replay.
+set -eu
+for v in 8 9 10 11 12; do
+    python replay_fair.py "$v" replay | grep '^{"arm"' > "test$v.out"
+    python replay_fair.py "$v" edges | grep '^PASS ' > "edges$v.txt"
+    test "$(wc -l < "edges$v.txt")" = 12
+done
+python cached.py base 7 8 9 10 11 12 |grep '^{"arm"' >cachetest.jsonl
+python burst.py base 7 8 9 10 11 12 |grep '^{"arm"' >burst.jsonl
+python arrivals.py base 7 11 |grep '^{"arm"' >arrivals.jsonl
+python arrivals.py 12 |grep '^{"arm"' >arrivals12.jsonl
+bash local_fair_checks

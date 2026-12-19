@@ -1,0 +1,7 @@
+set -eu
+python validate_replay.py test{7,8,9,10,11,12}.out >fairness-assertions.txt
+python cache_checks.py cachetest.jsonl burst.jsonl > warm-queues.md
+python record_cpu.py test{7,8,9,10,11,12}.out >fairness-cpu.md
+python batch_work.py test{7,11,12}.out >coupled-work.log
+python tailstep.py X70 >prior-queue.log
+cat arrivals.jsonl arrivals12.jsonl | python table.py /dev/stdin > alternate-loads.md

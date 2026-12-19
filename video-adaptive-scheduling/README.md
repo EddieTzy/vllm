@@ -1,10 +1,12 @@
 # Video prefill pacing in Qwen3-VL
 
+**[Follow-up on queue fairness and streaming](fairness-followup.md)**
+
 [HTTP results](http.md) • [Per-group data](http.csv) • [Scheduler replay](cpu.md) • [Candidate 4 implementation](pacing7.py) • [Fairness](fairness.md) • [Prior single-video study](../video-streaming-checks)
 
 ![Streaming and throughput by matched configuration](comparison.svg)
 
-## Decision
+## Earlier decision
 
 Keep the fourth implementation as an experimental option. It substantially reduced the frequency of long text gaps on this replay. Longer admission tails for both single-video and multi-video requests prevent a recommendation for general default scheduling. The measurements do not justify an unconditional upstream PR.
 

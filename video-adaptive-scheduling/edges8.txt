@@ -1,0 +1,12 @@
+PASS abort with in-flight encoder
+PASS retry and all three items
+PASS duplicate input cache reuse
+PASS repeated prefix 61998 110
+PASS fallback {'long_prefill_token_threshold': 1800}
+PASS fallback {'disable_chunked_mm_input': True}
+PASS fallback {'enable_chunked_prefill': False}
+PASS ordering fcfs
+PASS ordering priority
+PASS continuous queue, last of three items admitted at 9 before arrivals ended, depth 1
+PASS continuous queue, last of three items admitted at 9 before arrivals ended, depth 2
+PASS continuous queue, last of three items admitted at 9 before arrivals ended, depth 3

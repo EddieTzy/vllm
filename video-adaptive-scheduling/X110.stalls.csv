@@ -1,0 +1,7 @@
+label,kind,duration,completed_steps,overlap_encoders,peak_embeds,largest_prefill
+compete-c4-10,text,770.632,3,1,11132,2443
+compete-c4-17,double,543.432,1,1,12274,1129
+compete-c4-19,text,621.53,2,2,12320,1879
+compete-c4-19,text,543.467,1,1,12274,1129
+compete-c4-21,text,543.421,1,1,12274,1129
+mix-c4-0,single,573.96,3,0,0,0

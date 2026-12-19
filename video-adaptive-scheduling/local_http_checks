@@ -1,0 +1,36 @@
+set -eu
+arms="Z50 Z51 X70 X110 X120"
+new="X110 Z51 X120"
+python validate_http.py $arms
+for t in $new;do
+    python timeline.py "$t"
+    python join_steps.py "$t" >"$t.join.txt"
+done
+# Reuse the upstream validation used in the original report without replacing its table.
+python - "$@" <<'PY'
+import sys
+from pathlib import Path
+import inspect_http
+from tempfile import TemporaryDirectory
+import os
+path=Path.cwd()
+with TemporaryDirectory(dir=path) as tmp:
+    os.chdir(tmp)
+    labels = ["Z50","Z51","X70","X110","X120"]
+    for file in ["traffic.json"]+[x+".jsonl" for x in labels]:
+        Path(file).symlink_to(path/file)
+    inspect_http.main(labels)
+    Path("http.csv").replace(path/"fairness-http.csv")
+    os.chdir(path)
+PY
+python queue_audit.py $arms >queue-audit.md
+python flow_stats.py $arms >streaming-queue.md
+python summary_http.py $arms >fairness-http.md
+python fair.py $arms >admission.md
+python pauses.py $arms >pause-distribution.md
+python cost.py $arms >work-size.log
+python paired.py Z51 X110 Z51 X120 Z50 Z51 X70 X110 X110 X120 >response-pairs.csv
+python tailstep.py X110 Z51 X120 >new-queues.log
+python subevents.py $arms >pause-steps.csv
+python plot_queue.py
+python delay_parts.py >latency-components.md
