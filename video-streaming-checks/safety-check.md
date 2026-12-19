@@ -1,0 +1,19 @@
+# Candidate review
+
+## Scope and duplicate search
+
+The patch targets isolated, budgeted OpenCV video decode in the Python frontend. The problem appeared in the data exchange used with [#60612](https://github.com/vllm-project/vllm/pull/60612). [#60985](https://github.com/vllm-project/vllm/issues/60985) proposes resizing at decode time. [#71676](https://github.com/vllm-project/vllm/pull/71676) concerns hardware decode. [#71544](https://github.com/vllm-project/vllm/pull/71544) offers concurrent prefill via a separate connector with additional configuration. All three change different parts of the path. Searches of open GitHub issues and pull requests for OpenCV, shared memory, process pool, memfd, IPC and pickle found no corresponding decoded RGB transport proposal. See upstream.txt and ipc-search.txt. Check again before review.
+
+## Design and failure handling
+
+- Retain OpenCV and FFmpeg in the child. Keep the ordinary path for no budget, small frames, unsuitable shape or failed shared storage. Reuse the existing budget pipe and ProcessPoolExecutor. No direct media access in the engine. No path supplied by the request can name a shared file. No kernel, image transformation, model or hardware decoder change.
+- VideoMediaIO uses SampledFramesCharge for decoded inputs. Individual decoders remain responsible for their charges. The worker checks allowed frame dimensions and computes distinct sampled frame count before pixel allocation. The parent approves the charge before offering storage. Rejecting the charge closes the endpoints. Extra frame copies remain subject to the existing budget. Duplicate indices, rotation and recovery can change the actual array shape or length. Only a contiguous uint8 RGB array of the exact charged byte count is eligible.
+- The worker makes one checked write, seals the file and returns the layout. The private mapping is created only after the worker result, checked shape and file length. It stays alive through the array base. A consumer can modify its private view. Linux memfd storage still counts against memory limits. Kernel support and descriptor availability matter. A request may still fail on a broken transport, inability to map or a child fault. The path assumes the same trusted local worker and existing process-pool serialization as upstream. It adds fault containment tests but makes no claim of a sandbox for hostile workers.
+- Server media ingestion and video loader overrides use the same OpenCV worker when selected. The standalone unbudgeted Python entry point remains unchanged. NVDEC, TorchCodec, DeepStream, raw JPEG frames and Rust-only processing have no new dispatch. No new API or option. No material change to the scope of the existing decode cache or identifiers.
+- Core scheduler changes are excluded. A faster input path can put vision work in the same step as active decode. The scheduler interventions in this report have only been exercised on a single model and GPU. They need independent design review for fairness, prefix reuse, cache management, speculative decode, distributed scheduling, multimodal item boundaries and graph coverage before any wider proposal.
+
+## Validation and limitations
+
+Buildkite selects the existing video tests in the multimodal suite under .buildkite/test_areas/misc.yaml. The repository pre-commit checks passed on the two staged files. The focused CPU tests and HTTP comparisons are recorded in README.md. No full CI, non-Linux run, semantic answer evaluation or adversarial concurrent resource exhaustion test. The 32 MiB cutoff is a conservative boundary from this study. No claim of a universal cost crossover. The rollout decision should reflect the worst streaming regression as well as throughput.
+
+This is an AI-assisted engineering review. Human line review and validation remain with the submitter under the project's contribution policy. No upstream submission is represented by this record.

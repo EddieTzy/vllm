@@ -1,0 +1,273 @@
+B0P 259 errors []
+input 244 12846 output 4 256 length 103 distinct 68
+over500 23 events 31 total wall 178.92
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+1 1 mix 12 0.406 53.3 902 2461 13609 35 35 0
+1 1 small 10 0.844 76.9 151 1184 7821 34 34 0
+1 1 large 8 0.301 31.1 2043 3317 15974 36 36 0
+4 4 mix 20 1.32 135.6 951 2458 5727 580 580 4
+4 4 small 16 1.957 278.6 133 1827 3402 38 38 0
+4 4 large 12 0.788 92.9 1487 4121 6968 598 598 7
+8 8 mix 28 2.143 246.8 872 3107 4560 688 688 7
+8 8 small 24 4.157 485.9 119 1566 2016 31 31 0
+8 8 large 16 1.386 113.5 1633 3785 3942 605 605 3
+16 16 mix 48 2.494 254.0 838 2849 2883 369 650 1
+16 13 small 40 5.536 566.9 126 1450 1451 55 57 0
+16 16 large 25 1.604 209.9 1235 5804 5805 291 622 1
+H1P 259 errors []
+Same answer hashes vs first 142 of 259
+input 244 12846 output 4 256 length 104 distinct 68
+over500 1 events 1 total wall 177.81
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+1 1 mix 12 0.407 53.4 903 2455 13451 35 35 0
+1 1 small 10 0.867 79.0 121 1153 7608 34 34 0
+1 1 large 8 0.311 32.1 1944 3217 15463 36 36 0
+4 4 mix 20 1.348 138.3 998 2493 5804 266 283 0
+4 4 small 16 1.955 277.4 139 1826 3410 39 39 0
+4 4 large 12 0.782 90.1 1599 4136 7016 359 359 0
+8 8 mix 28 2.097 238.8 1018 3140 4735 360 360 0
+8 8 small 24 4.13 485.1 120 1579 1986 33 33 0
+8 8 large 16 1.344 115.0 1785 3793 3810 369 369 0
+16 16 mix 48 2.569 261.4 815 2838 2867 370 547 1
+16 13 small 40 5.401 569.9 117 1468 1469 58 59 0
+16 16 large 25 1.606 211.0 1193 5745 5746 293 494 0
+H3P 259 errors []
+Same answer hashes vs first 148 of 259
+input 244 12846 output 4 256 length 105 distinct 68
+over500 2 events 2 total wall 176.28
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+1 1 mix 12 0.407 53.4 902 2456 13372 34 34 0
+1 1 small 10 0.855 77.9 138 1170 7722 34 34 0
+1 1 large 8 0.313 32.3 1921 3194 15241 37 37 0
+4 4 mix 20 1.415 143.5 872 2419 5631 395 395 0
+4 4 small 16 1.971 279.8 124 1807 3364 42 42 0
+4 4 large 12 0.796 94.1 1516 4134 6942 408 408 0
+8 8 mix 28 2.154 247.4 832 3044 4536 399 399 0
+8 8 small 24 4.043 478.0 113 1572 2018 29 29 0
+8 8 large 16 1.375 115.2 1614 3764 3838 398 398 0
+16 16 mix 48 2.571 257.9 721 2726 2795 373 662 1
+16 13 small 40 5.416 573.8 114 1463 1464 51 73 0
+16 16 large 25 1.601 212.2 1173 5779 5788 295 549 1
+H4P 259 errors []
+Same answer hashes vs first 147 of 259
+input 244 12846 output 4 256 length 102 distinct 68
+over500 0 events 0 total wall 174.65
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+1 1 mix 12 0.421 55.2 824 2376 13124 35 35 0
+1 1 small 10 0.856 78.0 137 1168 7693 34 34 0
+1 1 large 8 0.316 32.6 1890 3162 15209 37 37 0
+4 4 mix 20 1.416 144.4 883 2419 5558 394 395 0
+4 4 small 16 1.965 278.3 130 1810 3359 38 38 0
+4 4 large 12 0.797 95.0 1439 4107 6917 408 408 0
+8 8 mix 28 2.168 249.9 812 3028 4502 399 399 0
+8 8 small 24 4.181 480.8 116 1537 1914 31 31 0
+8 8 large 16 1.373 113.6 1642 3786 3890 400 400 0
+16 16 mix 48 2.583 262.6 811 2886 2920 399 399 0
+16 13 small 40 5.433 557.2 118 1428 1429 58 58 0
+16 16 large 25 1.604 211.7 1217 5788 5789 294 340 0
+A0W 121 errors []
+input 247 12857 output 5 512 length 14 distinct 59
+over500 50 events 186 total wall 94.39
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.705 143.0 9245 19672 25050 1122 1122 23
+4 4 mix 24 1.014 166.9 1112 3423 10438 615 615 2
+8 8 mix 30 1.665 241.2 1220 3685 7095 661 661 9
+16 16 mix 42 2.434 410.5 1246 4984 8209 622 623 16
+F0W 121 errors []
+Same answer hashes vs first 45 of 121
+input 247 12857 output 5 512 length 14 distinct 59
+over500 24 events 202 total wall 85.36
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.744 152.2 7004 19268 24983 726 1383 24
+4 4 mix 24 1.179 207.1 578 3118 8928 264 264 0
+8 8 mix 30 1.949 282.4 531 3259 6369 270 270 0
+16 16 mix 42 2.621 434.5 543 4524 7274 375 375 0
+G1W 121 errors []
+Same answer hashes vs first 45 of 121
+input 247 12857 output 5 512 length 13 distinct 59
+over500 0 events 0 total wall 87.34
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.697 139.0 8986 20189 25727 415 415 0
+4 4 mix 24 1.206 206.7 560 3062 8816 285 286 0
+8 8 mix 30 1.951 280.9 551 3259 6392 269 269 0
+16 16 mix 42 2.591 430.4 521 4599 7436 373 373 0
+G2W 121 errors []
+Same answer hashes vs first 45 of 121
+input 247 12857 output 5 512 length 13 distinct 59
+over500 0 events 0 total wall 87.3
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.69 141.1 9129 20338 25824 415 415 0
+4 4 mix 24 1.218 204.5 565 3029 8635 269 313 0
+8 8 mix 30 1.967 284.2 493 3213 6408 270 270 0
+16 16 mix 42 2.604 452.0 532 4632 7462 350 351 0
+G3W 121 errors []
+Same answer hashes vs first 47 of 121
+input 247 12857 output 5 512 length 13 distinct 59
+over500 0 events 0 total wall 85.07
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.738 150.5 7243 19312 24930 438 438 0
+4 4 mix 24 1.22 206.6 565 3027 8646 266 280 0
+8 8 mix 30 1.973 283.8 506 3195 6302 270 270 0
+16 16 mix 42 2.576 437.4 558 4629 7524 351 351 0
+G4W 121 errors []
+Same answer hashes vs first 45 of 121
+input 247 12857 output 5 512 length 12 distinct 59
+over500 0 events 0 total wall 84.66
+cap,peak,kind,n,req/s,tok/s,TTFT ms,completion ms,arrival end ms,worst gap p95 and max ms,affected
+16 16 large 25 0.736 150.1 6480 19140 25215 435 435 0
+4 4 mix 24 1.238 207.4 550 2989 8537 266 267 0
+8 8 mix 30 1.976 286.7 506 3239 6312 272 272 0
+16 16 mix 42 2.606 436.5 510 4558 7399 368 435 0
+B0P H1P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) +0.2% +0.2% +0.1% -0.2% -1.2% 0 0
+('small', 1) +2.7% +2.7% -19.8% -2.7% -2.7% 0 0
+('large', 1) +3.1% +3.1% -4.9% -3.0% -3.2% 0 0
+('mix', 4) +2.2% +2.0% +4.9% +1.4% +1.3% 4 0
+('small', 4) -0.1% -0.4% +4.2% -0.0% +0.2% 0 0
+('large', 4) -0.7% -3.0% +7.5% +0.4% +0.7% 7 0
+('mix', 8) -2.2% -3.2% +16.7% +1.0% +3.8% 7 0
+('small', 8) -0.6% -0.2% +0.9% +0.8% -1.5% 0 0
+('large', 8) -3.0% +1.3% +9.3% +0.2% -3.4% 3 0
+('mix', 16) +3.0% +2.9% -2.8% -0.4% -0.5% 1 1
+('small', 16) -2.4% +0.5% -7.1% +1.2% +1.3% 0 0
+('large', 16) +0.2% +0.5% -3.4% -1.0% -1.0% 1 0
+B0P H3P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) +0.2% +0.2% +0.0% -0.2% -1.7% 0 0
+('small', 1) +1.2% +1.2% -8.7% -1.2% -1.3% 0 0
+('large', 1) +3.8% +3.8% -6.0% -3.7% -4.6% 0 0
+('mix', 4) +7.3% +5.9% -8.4% -1.6% -1.7% 4 0
+('small', 4) +0.7% +0.4% -6.5% -1.1% -1.1% 0 0
+('large', 4) +1.1% +1.3% +1.9% +0.3% -0.4% 7 0
+('mix', 8) +0.5% +0.3% -4.6% -2.0% -0.5% 7 0
+('small', 8) -2.7% -1.6% -5.5% +0.4% +0.1% 0 0
+('large', 8) -0.8% +1.4% -1.1% -0.6% -2.6% 3 0
+('mix', 16) +3.1% +1.5% -14.0% -4.3% -3.0% 1 1
+('small', 16) -2.2% +1.2% -9.4% +0.9% +0.9% 0 0
+('large', 16) -0.2% +1.1% -5.0% -0.4% -0.3% 1 1
+B0P H4P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) +3.6% +3.6% -8.6% -3.5% -3.6% 0 0
+('small', 1) +1.4% +1.4% -9.5% -1.4% -1.6% 0 0
+('large', 1) +4.9% +4.9% -7.5% -4.7% -4.8% 0 0
+('mix', 4) +7.3% +6.5% -7.1% -1.6% -3.0% 4 0
+('small', 4) +0.4% -0.1% -2.0% -0.9% -1.3% 0 0
+('large', 4) +1.2% +2.2% -3.2% -0.3% -0.7% 7 0
+('mix', 8) +1.2% +1.3% -6.9% -2.6% -1.3% 7 0
+('small', 8) +0.6% -1.0% -2.3% -1.8% -5.1% 0 0
+('large', 8) -0.9% +0.1% +0.6% +0.0% -1.3% 3 0
+('mix', 16) +3.6% +3.4% -3.2% +1.3% +1.3% 1 0
+('small', 16) -1.9% -1.7% -5.7% -1.5% -1.5% 0 0
+('large', 16) +0.0% +0.9% -1.5% -0.3% -0.3% 1 0
+H1P H3P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) -0.0% -0.0% -0.1% +0.0% -0.6% 0 0
+('small', 1) -1.5% -1.5% +13.8% +1.5% +1.5% 0 0
+('large', 1) +0.7% +0.7% -1.2% -0.7% -1.4% 0 0
+('mix', 4) +5.0% +3.7% -12.7% -3.0% -3.0% 0 0
+('small', 4) +0.8% +0.8% -10.3% -1.0% -1.3% 0 0
+('large', 4) +1.8% +4.4% -5.2% -0.0% -1.0% 0 0
+('mix', 8) +2.7% +3.6% -18.3% -3.0% -4.2% 0 0
+('small', 8) -2.1% -1.5% -6.3% -0.4% +1.6% 0 0
+('large', 8) +2.3% +0.1% -9.6% -0.8% +0.7% 0 0
+('mix', 16) +0.1% -1.4% -11.5% -4.0% -2.5% 1 1
+('small', 16) +0.3% +0.7% -2.4% -0.4% -0.4% 0 0
+('large', 16) -0.3% +0.6% -1.7% +0.6% +0.7% 0 1
+H1P H4P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) +3.3% +3.3% -8.7% -3.2% -2.4% 0 0
+('small', 1) -1.3% -1.3% +12.9% +1.3% +1.1% 0 0
+('large', 1) +1.7% +1.7% -2.8% -1.7% -1.6% 0 0
+('mix', 4) +5.0% +4.4% -11.5% -3.0% -4.2% 0 0
+('small', 4) +0.5% +0.3% -5.9% -0.9% -1.5% 0 0
+('large', 4) +1.9% +5.4% -10.0% -0.7% -1.4% 0 0
+('mix', 8) +3.4% +4.6% -20.2% -3.6% -4.9% 0 0
+('small', 8) +1.2% -0.9% -3.2% -2.6% -3.6% 0 0
+('large', 8) +2.1% -1.2% -8.0% -0.2% +2.1% 0 0
+('mix', 16) +0.5% +0.5% -0.4% +1.7% +1.8% 1 0
+('small', 16) +0.6% -2.2% +1.5% -2.7% -2.7% 0 0
+('large', 16) -0.1% +0.3% +2.0% +0.7% +0.7% 0 0
+H3P H4P changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('mix', 1) +3.4% +3.4% -8.6% -3.3% -1.8% 0 0
+('small', 1) +0.1% +0.1% -0.8% -0.1% -0.4% 0 0
+('large', 1) +1.0% +1.0% -1.6% -1.0% -0.2% 0 0
+('mix', 4) +0.0% +0.6% +1.4% -0.0% -1.3% 0 0
+('small', 4) -0.3% -0.5% +4.8% +0.1% -0.2% 0 0
+('large', 4) +0.1% +0.9% -5.1% -0.7% -0.4% 0 0
+('mix', 8) +0.6% +1.0% -2.4% -0.5% -0.7% 0 0
+('small', 8) +3.4% +0.6% +3.3% -2.2% -5.2% 0 0
+('large', 8) -0.2% -1.4% +1.7% +0.6% +1.4% 0 0
+('mix', 16) +0.4% +1.8% +12.5% +5.9% +4.5% 1 0
+('small', 16) +0.3% -2.9% +4.1% -2.4% -2.4% 0 0
+('large', 16) +0.2% -0.2% +3.8% +0.2% +0.0% 1 0
+A0W F0W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +5.5% +6.4% -24.2% -2.1% -0.3% 23 24
+('mix', 4) +16.3% +24.0% -48.1% -8.9% -14.5% 2 0
+('mix', 8) +17.1% +17.1% -56.5% -11.6% -10.2% 9 0
+('mix', 16) +7.7% +5.9% -56.4% -9.2% -11.4% 16 0
+A0W G1W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -1.2% -2.8% -2.8% +2.6% +2.7% 23 0
+('mix', 4) +19.0% +23.8% -49.6% -10.5% -15.5% 2 0
+('mix', 8) +17.2% +16.5% -54.8% -11.6% -9.9% 9 0
+('mix', 16) +6.4% +4.9% -58.2% -7.7% -9.4% 16 0
+A0W G2W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -2.1% -1.3% -1.3% +3.4% +3.1% 23 0
+('mix', 4) +20.2% +22.5% -49.2% -11.5% -17.3% 2 0
+('mix', 8) +18.1% +17.8% -59.5% -12.8% -9.7% 9 0
+('mix', 16) +7.0% +10.1% -57.3% -7.1% -9.1% 16 0
+A0W G3W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +4.6% +5.3% -21.7% -1.8% -0.5% 23 0
+('mix', 4) +20.4% +23.7% -49.2% -11.6% -17.2% 2 0
+('mix', 8) +18.5% +17.7% -58.5% -13.3% -11.2% 9 0
+('mix', 16) +5.8% +6.6% -55.2% -7.1% -8.4% 16 0
+A0W G4W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +4.3% +5.0% -29.9% -2.7% +0.7% 23 0
+('mix', 4) +22.2% +24.3% -50.5% -12.7% -18.2% 2 0
+('mix', 8) +18.7% +18.9% -58.5% -12.1% -11.0% 9 0
+('mix', 16) +7.1% +6.3% -59.1% -8.5% -9.9% 16 0
+F0W G1W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -6.3% -8.7% +28.3% +4.8% +3.0% 24 0
+('mix', 4) +2.3% -0.2% -3.0% -1.8% -1.3% 0 0
+('mix', 8) +0.1% -0.5% +3.8% +0.0% +0.4% 0 0
+('mix', 16) -1.1% -0.9% -4.1% +1.7% +2.2% 0 0
+F0W G2W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -7.3% -7.3% +30.3% +5.6% +3.4% 24 0
+('mix', 4) +3.3% -1.2% -2.2% -2.9% -3.3% 0 0
+('mix', 8) +0.9% +0.6% -7.1% -1.4% +0.6% 0 0
+('mix', 16) -0.6% +4.0% -2.1% +2.4% +2.6% 0 0
+F0W G3W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -0.9% -1.1% +3.4% +0.2% -0.2% 24 0
+('mix', 4) +3.5% -0.2% -2.2% -2.9% -3.2% 0 0
+('mix', 8) +1.2% +0.5% -4.8% -2.0% -1.1% 0 0
+('mix', 16) -1.7% +0.7% +2.7% +2.3% +3.4% 0 0
+F0W G4W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -1.2% -1.4% -7.5% -0.7% +0.9% 24 0
+('mix', 4) +5.1% +0.2% -4.7% -4.2% -4.4% 0 0
+('mix', 8) +1.4% +1.5% -4.7% -0.6% -0.9% 0 0
+('mix', 16) -0.6% +0.5% -6.1% +0.7% +1.7% 0 0
+G1W G2W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -1.0% +1.5% +1.6% +0.7% +0.4% 0 0
+('mix', 4) +1.0% -1.1% +0.9% -1.1% -2.0% 0 0
+('mix', 8) +0.8% +1.2% -10.5% -1.4% +0.3% 0 0
+('mix', 16) +0.5% +5.0% +2.1% +0.7% +0.3% 0 0
+G1W G3W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +5.8% +8.3% -19.4% -4.3% -3.1% 0 0
+('mix', 4) +1.1% -0.1% +0.8% -1.1% -1.9% 0 0
+('mix', 8) +1.1% +1.0% -8.3% -2.0% -1.4% 0 0
+('mix', 16) -0.6% +1.6% +7.1% +0.6% +1.2% 0 0
+G1W G4W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +5.5% +8.0% -27.9% -5.2% -2.0% 0 0
+('mix', 4) +2.7% +0.3% -1.7% -2.4% -3.2% 0 0
+('mix', 8) +1.3% +2.1% -8.2% -0.6% -1.2% 0 0
+('mix', 16) +0.6% +1.4% -2.1% -0.9% -0.5% 0 0
+G2W G3W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +6.9% +6.7% -20.7% -5.0% -3.5% 0 0
+('mix', 4) +0.2% +1.0% -0.0% -0.0% +0.1% 0 0
+('mix', 8) +0.3% -0.1% +2.5% -0.6% -1.7% 0 0
+('mix', 16) -1.1% -3.2% +4.8% -0.1% +0.8% 0 0
+G2W G4W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) +6.6% +6.4% -29.0% -5.9% -2.4% 0 0
+('mix', 4) +1.7% +1.4% -2.6% -1.3% -1.1% 0 0
+('mix', 8) +0.5% +0.9% +2.5% +0.8% -1.5% 0 0
+('mix', 16) +0.1% -3.4% -4.1% -1.6% -0.8% 0 0
+G3W G4W changes in req/s, tok/s, TTFT, completion, arrival to completion, affected count
+('large', 16) -0.3% -0.3% -10.5% -0.9% +1.1% 0 0
+('mix', 4) +1.5% +0.4% -2.6% -1.3% -1.3% 0 0
+('mix', 8) +0.2% +1.0% +0.0% +1.4% +0.2% 0 0
+('mix', 16) +1.1% -0.2% -8.6% -1.5% -1.7% 0 0

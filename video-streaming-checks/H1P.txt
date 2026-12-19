@@ -1,0 +1,6 @@
+H1P total 259 gaps 1 affected 1
+clusters 1
+mix16 144962.1 x1 547 ms step 262 outputs 2 scheduled [] encoder [(-2, 249), (32, 239), (286, 348)]
+encoder >100ms 94 max 358
+large mixed steps 0
+graph counts ['"decode","FULL"} 9003.0', '"prefill","PIECEWISE"} 204.0', '"prefill","NONE"} 213.0']

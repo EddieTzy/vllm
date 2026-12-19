@@ -1,0 +1,24 @@
+set -eu
+d=q3vl-profile/guard
+for r in "$@";do
+ test ! -e "$d/server$r.log"
+ bash "$d/launch" "$r" &
+ pid=$!
+ for i in {1..420};do
+   if grep -qs 'Application startup complete' "$d/server$r.log";then break;fi
+   if ! kill -0 "$pid" 2>/dev/null;then tail -c900 "$d/server$r.log" || true;exit 1;fi
+   sleep 1
+ done
+ trap 'sudo docker stop -t 20 qvlguard' EXIT
+ grep -qs 'Application startup complete' "$d/server$r.log"
+ sudo docker exec qvlguard bash -c 'cd /study/ipc/.venv/lib/python3.13/site-packages; sha256sum vllm/multimodal/video_decoders/opencv.py vllm/v1/core/sched/scheduler.py; python --version' >"$d/version$r"
+ metrics(){ sudo docker exec qvlguard python -c 'import urllib.request; print("\n".join(x for x in urllib.request.urlopen("http://127.0.0.1:8000/metrics").read().decode().splitlines() if "cudagraph_step_tokens" in x))'; }
+ metrics > "$d/$r.cg"
+ sudo docker exec qvlguard python -u /study/guard/client.py >"$d/$r.jsonl" 2>"$d/$r.err"
+ metrics >> "$d/$r.cg"
+ sudo docker stop -t 20 qvlguard
+ trap - EXIT
+ wait "$pid" || true
+ grep '"group"' "$d/$r.jsonl"
+ sleep 2
+done

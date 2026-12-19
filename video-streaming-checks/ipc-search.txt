@@ -1,0 +1,9 @@
+is:pr "memfd" "frame"
+is:pr "OpenCV" "IPC"
+[71676,"[Frontend] Support NVDEC video decoding with bounded GPU memory"]
+[64366,"[Dependency] Upgrade numba to 0.68.1"]
+is:pr "frame" "decoder" "process pool"
+is:issue "memfd" "frame"
+is:issue "OpenCV" "IPC"
+is:issue "frame" "decoder" "process pool"
+[69115,"[RFC]: [Rust Frontend] Speech-to-text APIs (`/v1/audio/transcriptions`, `/v1/audio/translations`)"]

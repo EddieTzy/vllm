@@ -1,0 +1,28 @@
+is:issue "OpenCV" "shared memory"
+is:issue "OpenCV" "memfd"
+is:issue "OpenCV" "pickle"
+is:issue "video" "long prefill" "decode"
+[60985,"[Performance]: Resize video frames while decoding to skip full-resolution copies"]
+[70403,"[Feature][ROCm]: ShardQ for GLM-5.3-Flash"]
+[70029,"[Bug]: Image request never gets a first token when embedding count equals batch budget but placeholder span exceeds it"]
+[51948,"[RFC]: Bounded-memory video sessions — KV retention for long-running streaming-input requests"]
+[50780,"[Bug]: CUDA graph memory profiler charges an mnbt-linear profiling transient as \"graph memory\" → KV cache pool −18–24% on hybrid GDN models since v0.26.0 (the real FULL graphs cost ~24 MiB each)"]
+is:pr "OpenCV" "shared memory"
+[44404,"[Profiler] Get Detailed MultiModal Data Preprocessing Timing Stats"]
+[64366,"[Dependency] Upgrade numba to 0.68.1"]
+is:pr "OpenCV" "memfd"
+is:pr "OpenCV" "pickle"
+is:pr "video" "long prefill" "decode"
+[59693,"[ROCm][Perf] Kimi-K3: token-sharded residual stream for long prefills"]
+[71544,"[Core][V2] Prefill lane: prefill long prompts concurrently with decode"]
+[68233,"[ROCm][JIT] Warm the sparse MLA split-K decode kernels at every split count"]
+[70999,"[ROCm][Perf][Kimi-K3] Tune the AttnRes Triton kernel on gfx950"]
+[66424,"[ROCm][Perf] Route sink-less sparse MLA prefill to AITER OPUS on gfx950"]
+[57134,"[ROCm][Bugfix] Support FP8 KV cache for NoPE sparse MLA"]
+[60445,"[Perf][Gemma4][V1] Enable and optimize KV-sharing fast prefill and decode metadata"]
+[57523,"[ROCm][DSv4.1] Read the V4.1 KV records (MXFP8 and NVFP4) on gfx950"]
+[68301,"[Attention] Remove the dense-MHA prefill route from sparse MLA"]
+[48835,"[Bugfix][Multimodal] Fix Qwen2.5-VL EVS M-RoPE positions for chunked prefill and multiple media items"]
+[68234,"[ROCm][Perf] Don't specialize the GDN post-conv kernel on b/a alignment"]
+[56493,"[Perf][Marlin] Group full-K tiles for wide block-FP8 GEMMs on SM89"]
+[70010,"[Reasoning] Support per-request reasoning_end_str for thinking_token_budget"]

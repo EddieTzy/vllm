@@ -1,0 +1,22 @@
+set -eu
+cd q3vl-profile
+test "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)" -lt 1000
+tag=$1
+site=/study/ipc/.venv/lib/python3.13/site-packages/vllm
+extra=()
+if [[ $tag == *P* ]];then
+    extra+=(-e TRACE_RUN="$tag" -e PYTHONPATH=/study/guard)
+    for mod in v1/worker/gpu/mm/encoder_runner v1/worker/gpu/model_runner v1/engine/core v1/engine/output_processor multimodal/processing/processor multimodal/media/video; do
+        file=${mod//\//_}
+        extra+=(-v "$PWD/stall/$file.py:$site/$mod.py:ro")
+    done
+fi
+if [[ $tag != A* ]];then
+    src=orig
+    if [[ $tag == F* || $tag == G* ]];then src=final;fi
+    extra+=(-v "$PWD/guard/$src.py:$site/multimodal/video_decoders/opencv.py:ro")
+fi
+if [[ $tag == G* || $tag == H* ]];then
+    extra+=(-v "$PWD/guard/schedule_${tag:1:1}.py:$site/v1/core/sched/scheduler.py:ro")
+fi
+sudo docker run --rm --name qvlguard --gpus device=0 --network none --shm-size 16g -v "$PWD/latest/sparse_mla_attention.py:/study/ipc/.venv/lib/python3.13/site-packages/vllm/model_executor/layers/attention/sparse_mla_attention.py:ro" -v "$PWD:/study" -v "$PWD/cache:/root/.cache" "${extra[@]}" -e VIRTUAL_ENV=/study/ipc/.venv -e PATH=/study/ipc/.venv/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin -e HF_HUB_OFFLINE=1 -e VLLM_NO_USAGE_STATS=1 -e LD_LIBRARY_PATH=/usr/local/cuda-13.2/compat:/opt/vllm-omni-cudnn/nvidia/cudnn/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 -e VLLM_PLUGINS= --entrypoint /study/ipc/.venv/bin/vllm local/omni-profile:cu132-vllm035 serve /study/model --host 127.0.0.1 --allowed-local-media-path /study/field/clips >guard/server$tag.log 2>&1

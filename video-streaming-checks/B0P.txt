@@ -1,0 +1,19 @@
+B0P total 259 gaps 31 affected 23
+clusters 14
+large16 165238.7 x1 622 ms step 338 outputs 2 scheduled [] encoder [(-46, 354), (343, 245), (395, 229)]
+large4 93365.8 x3 564 ms step 561 outputs 0 scheduled [(-480, [1, 1, 6241]), (-43, [1, 1, 1, 8189]), (-2, [1, 1, 1, 2432])] encoder [(-478, 125), (-40, 212)]
+large4 96002.9 x1 570 ms step 567 outputs 0 scheduled [(-65, [1, 8191]), (-2, [1, 3925])] encoder [(-63, 245)]
+large4 97070.9 x3 598 ms step 595 outputs 0 scheduled [(-45, [1, 1, 1, 8189]), (-2, [1, 1, 1, 3925])] encoder [(-496, 198), (-42, 245)]
+large4 99118.7 x2 582 ms step 578 outputs 0 scheduled [(-44, [1, 1, 8190]), (-2, [1, 1, 4278])] encoder [(-41, 231)]
+large4 99995.6 x3 536 ms step 533 outputs 0 scheduled [(-40, [1, 1, 1, 8189]), (-2, [1, 1, 1, 3740])] encoder [(-37, 178)]
+large8 130748.1 x2 549 ms step 545 outputs 0 scheduled [(-64, [1, 1, 8190]), (-2, [1, 1, 3757])] encoder [(-61, 217)]
+large8 131583.5 x3 605 ms step 601 outputs 0 scheduled [(-62, [1, 1, 1, 8189]), (-1, [1, 1, 1, 4031])] encoder [(-59, 270)]
+mix16 145943.1 x1 650 ms step 370 outputs 2 scheduled [] encoder [(-320, 243), (-40, 232), (0, 348), (615, 242)]
+mix4 69013.6 x1 535 ms step 534 outputs 0 scheduled [(-57, [1, 8191]), (-2, [1, 711, 24])] encoder [(-54, 185)]
+mix4 71597.5 x2 580 ms step 578 outputs 0 scheduled [(-42, [1, 1, 8190]), (-1, [1, 1, 3903, 314])] encoder [(-39, 235)]
+mix4 74592.7 x1 578 ms step 576 outputs 0 scheduled [(-42, [1, 8191]), (-1, [1, 4103, 375])] encoder [(-40, 234)]
+mix8 109548.2 x3 688 ms step 686 outputs 0 scheduled [(-62, [1, 1, 1, 8189]), (0, [1, 1, 1, 4652, 77])] encoder [(-60, 366)]
+mix8 112422.6 x5 587 ms step 585 outputs 0 scheduled [(-43, [1, 1, 1, 1, 1, 8187]), (-1, [1, 1, 1, 1, 1, 3877, 303])] encoder [(-40, 237)]
+encoder >100ms 94 max 366
+large mixed steps 13
+graph counts ['"prefill","NONE"} 69.0', '"prefill","PIECEWISE"} 199.0', '"decode","FULL"} 9139.0']

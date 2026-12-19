@@ -1,0 +1,11 @@
+3.13.18 (main, Nov 11 2026, 00:17:48) [Clang 23.1.3 ]
+abort after budget approval contained, pool recovered. Retained fds with one live array 0
+12 concurrent requests, charges and RGB exact, no retained mappings or descriptors
+caller cancellation at budget approval, underlying work completed and resources released
+denied charge, then valid mapped retry OK
+FD headroom 0 RGB exact mapped False
+FD headroom 1 RGB exact mapped True
+FD headroom 2 RGB exact mapped True
+FD headroom 3 RGB exact mapped True
+FD headroom 4 RGB exact mapped True
+valid retries after descriptor pressure OK
