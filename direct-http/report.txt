@@ -1,0 +1,62 @@
+C 1
+A 46 req/s, tok/s 1.6834 41.718
+first mean p95 max 319.73 1495.38 4046.55 >250,500 6 3
+completion mean p95 max 593.94 1924.47 4326.46 >250,500 46 12
+worst gap mean p95 max 11.99 12.73 13.25 >250,500 0 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1495.38
+draw.mp4 mean first 4046.55
+pedestrians.avi mean first 2531.04
+other mean first 154.3
+B 46 req/s, tok/s 1.8038 44.704
+first mean p95 max 281.25 1392.52 3231.04 >250,500 6 3
+completion mean p95 max 554.28 1818.97 3510.69 >250,500 46 12
+worst gap mean p95 max 11.95 12.55 13.28 >250,500 0 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1392.52
+draw.mp4 mean first 3231.04
+pedestrians.avi mean first 1884.05
+other mean first 149.54
+C 46 req/s, tok/s 1.8573 46.03
+first mean p95 max 265.56 1361.46 3141.05 >250,500 5 3
+completion mean p95 max 538.31 1788.62 3420.96 >250,500 46 8
+worst gap mean p95 max 12.1 12.85 14.0 >250,500 0 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1361.46
+draw.mp4 mean first 3141.05
+pedestrians.avi mean first 1718.4
+other mean first 139.42
+A -> B throughput % 7.16 per group 7.16
+same text 46 of 46 first and completion % -12.04 -6.68
+B -> C throughput % 2.97 per group 2.97
+same text 46 of 46 first and completion % -5.58 -2.88
+A -> C throughput % 10.33 per group 10.33
+same text 46 of 46 first and completion % -16.94 -9.37
+C 4
+A 368 req/s, tok/s 4.5324 113.039
+first mean p95 max 449.55 1726.06 4647.85 >250,500 94 60
+completion mean p95 max 834.46 2848.08 5784.59 >250,500 368 176
+worst gap mean p95 max 47.83 103.72 386.85 >250,500 5 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1651.92
+draw.mp4 mean first 4401.44
+pedestrians.avi mean first 2919.93
+other mean first 272.23
+B 368 req/s, tok/s 5.0058 124.37
+first mean p95 max 365.14 1573.38 3507.8 >250,500 77 44
+completion mean p95 max 763.5 2467.89 4309.76 >250,500 368 175
+worst gap mean p95 max 55.36 210.51 405.87 >250,500 11 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1597.93
+draw.mp4 mean first 3307.6
+pedestrians.avi mean first 2139.93
+other mean first 226.76
+C 368 req/s, tok/s 4.9565 123.023
+first mean p95 max 366.95 1503.16 3565.76 >250,500 78 49
+completion mean p95 max 771.24 2468.86 4224.1 >250,500 368 181
+worst gap mean p95 max 56.23 213.87 406.11 >250,500 9 0
+Big_Buck_Bunny_720_10s_10MB.mp4 mean first 1595.31
+draw.mp4 mean first 3299.17
+pedestrians.avi mean first 2139.14
+other mean first 228.97
+A -> B throughput % 10.44 per group 15.75 11.9 7.18 2.94 7.9 18.04 12.06 7.79
+same text 295 of 368 first and completion % -18.78 -8.5
+B -> C throughput % -0.99 per group -2.23 -0.7 0.56 0.84 -0.59 -2.63 -1.04 -2.03
+same text 309 of 368 first and completion % 0.5 1.01
+A -> C throughput % 9.36 per group 13.17 11.11 7.78 3.8 7.27 14.93 10.9 5.6
+same text 307 of 368 first and completion % -18.37 -7.58
