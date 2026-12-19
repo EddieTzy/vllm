@@ -38,3 +38,7 @@ Primary sample, independent B then A. Latencies in ms, A → B.
 210/210 prompt lengths matched. 70/70 C1 and 124/140 C4 generated responses matched by hash. No claim of text equivalence at concurrent load. The largest mixed C4 first-text increases in shuffle 125 were ssv215.webm (159.50 → 2337.12) and sample_demo_1.mp4 (342.48 → 2486.44). The first does not take the MP4 shortcut. More detailed queue and decoder timing is needed to attribute the tail behavior.
 
 Pooling both pairs descriptively, MP4-only throughput improved 4.67% at C1 and 5.12% at C4, while mixed throughput changed +2.69% and -0.39%. The independent mixed C4 result includes a 23.05% P95 first-text increase. Hold the upstream change pending further study of that tail and the trade-off of an extra container parser.
+
+## Main update after the benchmark
+
+The patch applies unchanged to cde8b75cbcdb2f8b434468b9b739845c24c6863a. The three intervening commits left the multimodal code, its tests and Qwen3-VL model unchanged. For the focused regression run we mounted the only changed runtime module (Sparse MLA) from that revision over the a6768a2ac wheel alongside the candidate. The MP4, edit list and broken frame selection in latest.sh passed (4 passed, 129 deselected). Ruff checks, formatting and git diff --check passed on the updated checkout. HTTP measurements above remain pinned to a6768a2ac.
