@@ -1,0 +1,70 @@
+A6 vs B6 184 hash matches 153
+req/s 4.369 tok/s 108.82
+first mean p95 max 535.75 2325.05 4460.11 >250/500ms 52 39
+end mean p95 max 853.1 2600.75 4746.77 >250/500ms 184 101
+worst gap mean p95 max 37.68 119.5 213.02 >250/500ms 0 0
+req/s 4.914 tok/s 122.81
+first mean p95 max 394.58 1563.3 3391.7 >250/500ms 39 29
+end mean p95 max 773.13 2476.08 4155.13 >250/500ms 184 94
+worst gap mean p95 max 73.74 529.64 710.29 >250/500ms 11 11
+throughput % 12.46
+B6 vs B10 184 hash matches 157
+req/s 4.914 tok/s 122.81
+first mean p95 max 394.58 1563.3 3391.7 >250/500ms 39 29
+end mean p95 max 773.13 2476.08 4155.13 >250/500ms 184 94
+worst gap mean p95 max 73.74 529.64 710.29 >250/500ms 11 11
+req/s 4.939 tok/s 123.02
+first mean p95 max 375.24 1512.97 3393.27 >250/500ms 41 23
+end mean p95 max 772.98 2482.88 4290.19 >250/500ms 184 93
+worst gap mean p95 max 52.43 208.24 404.11 >250/500ms 3 0
+throughput % 0.52
+A10 vs B10 184 hash matches 152
+req/s 4.396 tok/s 109.02
+first mean p95 max 484.69 2094.46 4626.23 >250/500ms 47 37
+end mean p95 max 853.32 3030.95 5246.17 >250/500ms 184 98
+worst gap mean p95 max 47.18 103.43 238.25 >250/500ms 0 0
+req/s 4.939 tok/s 123.02
+first mean p95 max 375.24 1512.97 3393.27 >250/500ms 41 23
+end mean p95 max 772.98 2482.88 4290.19 >250/500ms 184 93
+worst gap mean p95 max 52.43 208.24 404.11 >250/500ms 3 0
+throughput % 12.34
+BH vs B11 184 hash matches 156
+req/s 5.008 tok/s 125.26
+first mean p95 max 377.39 1712.83 3403.15 >250/500ms 35 26
+end mean p95 max 762.08 2496.42 4104.08 >250/500ms 184 83
+worst gap mean p95 max 81.81 538.49 711.44 >250/500ms 13 13
+req/s 5.026 tok/s 125.32
+first mean p95 max 378.95 1488.52 3543.16 >250/500ms 40 25
+end mean p95 max 763.72 2491.21 4319.84 >250/500ms 184 84
+worst gap mean p95 max 50.08 203.74 405.13 >250/500ms 3 0
+throughput % 0.35
+A11 vs B11 184 hash matches 154
+req/s 4.478 tok/s 112.18
+first mean p95 max 458.38 2174.12 4581.32 >250/500ms 40 29
+end mean p95 max 842.69 3070.81 5272.13 >250/500ms 184 85
+worst gap mean p95 max 51.76 91.1 385.78 >250/500ms 7 0
+req/s 5.026 tok/s 125.32
+first mean p95 max 378.95 1488.52 3543.16 >250/500ms 40 25
+end mean p95 max 763.72 2491.21 4319.84 >250/500ms 184 84
+worst gap mean p95 max 50.08 203.74 405.13 >250/500ms 3 0
+throughput % 12.22
+A10,A11 vs B10,B11 368 hash matches 306
+req/s 4.437 tok/s 110.59
+first mean p95 max 471.53 2174.12 4626.23 >250/500ms 87 66
+end mean p95 max 848.0 3046.98 5272.13 >250/500ms 368 183
+worst gap mean p95 max 49.47 103.43 385.78 >250/500ms 7 0
+req/s 4.982 tok/s 124.16
+first mean p95 max 377.1 1503.7 3543.16 >250/500ms 81 48
+end mean p95 max 768.35 2491.21 4319.84 >250/500ms 368 177
+worst gap mean p95 max 51.25 208.24 405.13 >250/500ms 6 0
+throughput % 12.28
+B6,BH vs B10,B11 368 hash matches 313
+req/s 4.96 tok/s 124.02
+first mean p95 max 385.98 1712.83 3403.15 >250/500ms 74 55
+end mean p95 max 767.6 2490.89 4155.13 >250/500ms 368 177
+worst gap mean p95 max 77.77 529.8 711.44 >250/500ms 24 24
+req/s 4.982 tok/s 124.16
+first mean p95 max 377.1 1503.7 3543.16 >250/500ms 81 48
+end mean p95 max 768.35 2491.21 4319.84 >250/500ms 368 177
+worst gap mean p95 max 51.25 208.24 405.13 >250/500ms 6 0
+throughput % 0.43

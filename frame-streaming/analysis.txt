@@ -1,0 +1,93 @@
+AP 184
+_wait_for_output 1843 mean/max ms 11.62 552.29
+_process_engine_step 1847 mean/max ms 19.56 699.78
+execute_model 1841 mean/max ms 6.61 593.84
+process_outputs 1783 mean/max ms 0.12 0.39
+load_bytes 180 mean/max ms 191.19 2944.29
+apply 180 mean/max ms 30.64 426.81
+execute_mm_encoder 152 mean/max ms 21.02 140.17
+encoder_gpu_elapsed 152 mean/max ms 32.63 353.77
+loop 13 mean/max ms 155.56 301.22
+worst 198 >250/500 0 0
+mix125 ssv210.webm gap 198 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', -197), ('pedestrians.avi', 1462)]
+  load_bytes [(-1192, 198, '')]
+  loop [(-2, 188, '')]
+mix123 Moments14.mp4 gap 157 large TTFT []
+  _wait_for_output [(0, 154, '')]
+  _process_engine_step [(-2, 154, '')]
+  encoder_gpu_elapsed [(-26, 154, '55.93494415283203')]
+mix319 ssv216.webm gap 154 large TTFT [('pedestrians.avi', 1948)]
+  _wait_for_output [(0, 151, '')]
+  _process_engine_step [(-2, 151, '')]
+  load_bytes [(-752, 669, '')]
+  encoder_gpu_elapsed [(-27, 152, '54.98057556152344')]
+mix319 ssv200.webm gap 133 large TTFT [('draw.mp4', -500)]
+  _wait_for_output [(0, 129, '')]
+  _process_engine_step [(-2, 130, '')]
+  execute_model [(130, 154, '[1,1,1,471]')]
+  load_bytes [(-25, 25, '')]
+  encoder_gpu_elapsed [(-27, 130, '33.680511474609375'), (132, 155, '7.505824089050293')]
+mix125 ssv216.webm gap 130 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', 1354)]
+  _wait_for_output [(1, 128, '')]
+  _process_engine_step [(-2, 128, '')]
+  load_bytes [(-205, 516, '')]
+  encoder_gpu_elapsed [(-51, 129, '55.05820846557617')]
+mix237 Moments04.mp4 gap 119 large TTFT [('draw.mp4', -489), ('Big_Buck_Bunny_720_10s_10MB.mp4', 1600)]
+  _wait_for_output [(73, 117, '')]
+  _process_engine_step [(-3, 117, '')]
+  execute_model [(-2, 72, '[1,1,583]')]
+  load_bytes [(5, 741, '')]
+  encoder_gpu_elapsed [(-26, 117, '33.7501106262207'), (-1, 157, '9.657183647155762')]
+mix125 Moments17.mp4 gap 119 large TTFT []
+  _wait_for_output [(0, 116, '')]
+  _process_engine_step [(-2, 116, '')]
+  load_bytes [(-1617, 1223, '')]
+  encoder_gpu_elapsed [(-27, 116, '33.68268966674805')]
+BP 184
+_wait_for_output 1765 mean/max ms 11.72 556.3
+_process_engine_step 1770 mean/max ms 19.94 736.56
+process_outputs 1730 mean/max ms 0.13 0.43
+execute_model 1763 mean/max ms 6.88 735.3
+load_bytes 180 mean/max ms 123.1 1824.0
+apply 180 mean/max ms 31.49 455.45
+execute_mm_encoder 158 mean/max ms 19.51 98.5
+encoder_gpu_elapsed 158 mean/max ms 31.35 353.51
+worst 705 >250/500 14 11
+mix237 ssv211.webm gap 705 large TTFT [('draw.mp4', 983), ('pedestrians.avi', -32)]
+  _wait_for_output [(145, 702, ''), (704, 980, '')]
+  _process_engine_step [(-3, 702, ''), (702, 981, '')]
+  execute_model [(-2, 140, '[1,1,1,4658]')]
+  encoder_gpu_elapsed [(-31, 702, '347.11651611328125')]
+mix319 ssv202.webm gap 563 large TTFT [('draw.mp4', 0), ('Big_Buck_Bunny_720_10s_10MB.mp4', 615)]
+  _wait_for_output [(85, 559, ''), (562, 612, '')]
+  _process_engine_step [(-3, 559, ''), (559, 612, '')]
+  execute_model [(-2, 82, '[1,1,1,714]')]
+  encoder_gpu_elapsed [(-315, 560, '182.1171875')]
+mix125 ssv216.webm gap 559 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', 601), ('pedestrians.avi', 1854)]
+  _process_engine_step [(-2, 556, ''), (556, 599, '')]
+  execute_model [(-2, 552, '[1,712,245]')]
+  load_bytes [(-103, 586, '')]
+  encoder_gpu_elapsed [(-31, 557, '180.45213317871094'), (0, 557, '4.699135780334473')]
+mix123 Moments06.mp4 gap 554 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', 617), ('pedestrians.avi', 1621)]
+  _wait_for_output [(554, 614, '')]
+  _process_engine_step [(-2, 551, ''), (551, 614, '')]
+  execute_model [(-1, 550, '[1,712,583]')]
+  load_bytes [(-319, 325, '')]
+  apply [(328, 678, '')]
+  execute_mm_encoder [(1, 58, '')]
+  encoder_gpu_elapsed [(-62, 552, '206.52745056152344'), (1, 552, '9.80675220489502')]
+mix237 ssv206.webm gap 537 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', 586)]
+  _wait_for_output [(66, 534, '')]
+  _process_engine_step [(-2, 534, ''), (534, 583, '')]
+  execute_model [(-2, 62, '[1,1,713]')]
+  load_bytes [(-38, 30, '')]
+  encoder_gpu_elapsed [(-30, 535, '180.69427490234375'), (536, 611, '4.684512138366699')]
+mix123 ssv204.webm gap 527 large TTFT [('Big_Buck_Bunny_720_10s_10MB.mp4', -232), ('pedestrians.avi', 772)]
+  _wait_for_output [(335, 525, ''), (527, 769, '')]
+  _process_engine_step [(-2, 525, ''), (525, 769, '')]
+  execute_model [(-1, 328, '[1,1,3743,375]')]
+  execute_mm_encoder [(0, 43, '')]
+  encoder_gpu_elapsed [(-94, 525, '237.62098693847656'), (0, 770, '6.253439903259277')]
+mix237 ssv210.webm gap 279 large TTFT [('draw.mp4', 279), ('pedestrians.avi', -737)]
+  _wait_for_output [(0, 276, '')]
+  _process_engine_step [(-3, 276, '')]
