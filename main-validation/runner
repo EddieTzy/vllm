@@ -1,0 +1,21 @@
+set -eu
+cd q3vl-profile/latest
+for arm in A B;do
+    for n in {1..450}; do
+        if grep -q 'Application startup complete' server$arm.log;then break;fi
+        if ! sudo docker inspect qvlmain >/dev/null 2>&1;then tail -c600 server$arm.log;exit 3;fi
+        sleep 2
+    done
+    sudo docker exec qvlmain bash -c 'cd /study/latest/pkg; sha256sum vllm/multimodal/video_decoders/opencv.py; python -c "import vllm;print(vllm.__version__,vllm.__file__)"' >version$arm
+    sudo docker exec qvlmain python -u /study/latest/client.py >result$arm.log 2>&1 || { tail -c500 result$arm.log; exit 4; }
+    test "$(grep -c '^REQ ' result$arm.log)" = 218
+    sudo docker stop -t 25 qvlmain
+    if [ "$arm" = A ];then
+        cd ../..
+        ARM=B bash q3vl-profile/latest/launch &
+        pid=$!
+        cd q3vl-profile/latest
+        for i in {1..20};do if sudo docker inspect qvlmain >/dev/null 2>&1;then break;fi; sleep 1;done
+    fi
+done
+wait "$pid"

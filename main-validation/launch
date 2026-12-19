@@ -1,0 +1,8 @@
+set -eu
+cd q3vl-profile
+test "$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)" -lt 1000
+case $ARM in
+A) extra=();;
+B) extra=(-v "$PWD/latest/candidate.py:/study/latest/pkg/vllm/multimodal/video_decoders/opencv.py:ro");;
+esac
+sudo docker run --rm --name qvlmain --gpus device=0 --network none --shm-size 16g -v "$PWD:/study" -v "$PWD/cache:/root/.cache" "${extra[@]}" -e PYTHONPATH=/study/latest/pkg:/study/latest/deps -e VLLM_MEDIA_LOADING_THREAD_COUNT=4 -e HF_HUB_OFFLINE=1 -e VLLM_NO_USAGE_STATS=1 -e OMP_NUM_THREADS=6 -e LD_LIBRARY_PATH=/usr/local/cuda-13.2/compat:/opt/vllm-omni-cudnn/nvidia/cudnn/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 -e VLLM_PLUGINS= --entrypoint vllm local/omni-profile:cu132-vllm035 serve /study/model --host 127.0.0.1 --max-model-len 32768 --gpu-memory-utilization 0.72 --max-num-seqs 4 --allowed-local-media-path /study/media --limit-mm-per-prompt '{"image":1,"video":1}' --media-io-kwargs '{"video":{"num_frames":-1,"fps":2}}' --no-enable-prefix-caching --mm-processor-cache-gb 0 >latest/server$ARM.log 2>&1

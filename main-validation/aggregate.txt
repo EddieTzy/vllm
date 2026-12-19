@@ -1,0 +1,4 @@
+('mix', '1') A 1.712 B 1.758 change % 2.69 per matched group [4.26, 1.15]
+('mix', '4') A 4.442 B 4.425 change % -0.39 per matched group [1.03, 3.46, -2.11, -3.83]
+('mp4', '1') A 1.513 B 1.584 change % 4.67 per matched group [5.11, 4.22]
+('mp4', '4') A 3.448 B 3.625 change % 5.12 per matched group [7.47, 6.36, 2.49, 4.17]

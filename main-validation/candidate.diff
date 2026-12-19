@@ -1,0 +1,91 @@
+diff --git a/tests/multimodal/test_video.py b/tests/multimodal/test_video.py
+index 3a30532..9650497 100644
+--- a/tests/multimodal/test_video.py
++++ b/tests/multimodal/test_video.py
+@@ -1680,0 +1681,26 @@ def test_opencv_single_frame_video_survives_metadata_probe(frame_recovery):
++def test_opencv_mp4_timeline_probe():
++    """Only an intact, untrimmed packet timeline can bypass the end seek."""
++    probe = opencv_decoders._has_complete_mp4_timeline
++    data = create_long_gop_video(num_frames=20)
++    assert probe(data, 20)
++    assert not probe(data, 19)
++    assert not probe(data, 21)
++    assert not probe(data[:128], 20)
++    assert not probe((ASSETS_DIR / "corrupted.mp4").read_bytes(), 26)
++    trimmed, _ = create_edit_list_trimmed_video(num_frames=90, trim_start_frame=60)
++    assert not probe(trimmed, 90)
++
++
++def test_opencv_mp4_sampling_without_pyav(monkeypatch: pytest.MonkeyPatch):
++    """The optional probe must not change the sampled pixels or metadata."""
++    data = create_long_gop_video(num_frames=20, fps=10)
++    target = VideoTargetMetadata(num_frames=-1, fps=2, max_duration=300)
++    frames, metadata = _decode_instrumented_opencv(Qwen3VLVideoBackend, data, target)
++    monkeypatch.setitem(sys.modules, "av", None)
++    fallback, fallback_metadata = _decode_instrumented_opencv(
++        Qwen3VLVideoBackend, data, target
++    )
++    assert metadata == fallback_metadata
++    np.testing.assert_array_equal(frames, fallback)
++
++
+diff --git a/vllm/multimodal/video_decoders/opencv.py b/vllm/multimodal/video_decoders/opencv.py
+index db088a7..b7f14dc 100644
+--- a/vllm/multimodal/video_decoders/opencv.py
++++ b/vllm/multimodal/video_decoders/opencv.py
+@@ -160,0 +161,48 @@ def decode_opencv(
++# Limit the extra demux pass to short, small clips.
++_MAX_PROBE_BYTES = 16 * 1024 * 1024
++_MAX_PROBE_FRAMES = 2048
++
++
++def _has_complete_mp4_timeline(data: bytes, count: int) -> bool:
++    """Check for one presentable packet per frame without decoding pixels."""
++    if not 1 < count <= _MAX_PROBE_FRAMES or len(data) > _MAX_PROBE_BYTES:
++        return False
++    if data[4:8] != b"ftyp":
++        return False
++
++    try:
++        import av
++        from av.bitstream import BitStreamFilterContext
++        from av.error import FFmpegError
++    except (ImportError, OSError):
++        return False
++
++    try:
++        with av.open(BytesIO(data), format="mov") as container:
++            videos = container.streams.video
++            if len(videos) != 1:
++                return False
++            stream = videos[0]
++            if stream.frames != count or stream.name not in ("h264", "hevc"):
++                return False
++            # Damaged length-prefixed NAL units can lack the corrupt flag.
++            check = BitStreamFilterContext(stream.name + "_mp4toannexb", stream)
++            seen = 0
++            for packet in container.demux(stream):
++                if not packet.size:
++                    continue
++                if (
++                    packet.is_discard
++                    or packet.is_corrupt
++                    or packet.pts is None
++                    or packet.pts < 0
++                    or seen >= count
++                ):
++                    return False
++                check.filter(packet)
++                seen += 1
++            return seen == count
++    except (FFmpegError, OSError, ValueError, AttributeError, OverflowError):
++        return False
++
++
+@@ -224 +272,5 @@ class OpenCVVideoBackendMixin:
+-        if total_frames_num > 1 and cap.set(cv2.CAP_PROP_POS_AVI_RATIO, 1.0):
++        if (
++            total_frames_num > 1
++            and not _has_complete_mp4_timeline(data, total_frames_num)
++            and cap.set(cv2.CAP_PROP_POS_AVI_RATIO, 1.0)
++        ):

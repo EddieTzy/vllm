@@ -1,0 +1,46 @@
+mix/C1 pairs 46 prompt tokens equal 46 answers equal 46
+req/s 1.698 1.771 4.26
+output tokens 1140 1140 0.0
+tok/s 42.089 43.882 4.26
+mean first 314.648 290.938 -7.54
+median first 140.895 122.18 -13.28
+p95 first 1474.12 1482.12 0.54
+mean full 588.727 564.678 -4.08
+median full 401.225 388.785 -3.1
+p95 full 1902.78 1913.27 0.55
+mp4 first 393.235 348.581 -11.36
+other first 228.916 228.055 -0.38
+mix/C4 pairs 92 prompt tokens equal 92 answers equal 74
+req/s 4.373 4.471 2.24
+output tokens 2264 2267 0.13
+tok/s 107.62 110.176 2.38
+mean first 509.729 482.756 -5.29
+median first 172.7 162.565 -5.87
+p95 first 2155.88 2077.51 -3.64
+mean full 822.317 803.807 -2.25
+median full 512.925 511.86 -0.21
+p95 full 2447.2 2344.55 -4.19
+mp4 first 560.987 557.941 -0.54
+other first 453.811 400.735 -11.7
+mp4/C1 pairs 24 prompt tokens equal 24 answers equal 24
+req/s 1.505 1.582 5.11
+output tokens 626 626 0.0
+tok/s 39.265 41.271 5.11
+mean first 376.437 343.763 -8.68
+median first 131.93 115.89 -12.16
+p95 first 1515.15 1411.28 -6.86
+mean full 664.229 631.93 -4.86
+median full 437.14 422.26 -3.4
+p95 full 1941.46 1839.75 -5.24
+mp4 first 376.437 343.763 -8.68
+mp4/C4 pairs 48 prompt tokens equal 48 answers equal 44
+req/s 3.397 3.632 6.91
+output tokens 1246 1243 -0.24
+tok/s 88.188 94.056 6.65
+mean first 542.192 492.129 -9.23
+median first 168.275 148.61 -11.69
+p95 first 2424.93 2239.96 -7.63
+mean full 890.282 858.913 -3.52
+median full 541.605 531.86 -1.8
+p95 full 3096.68 2903.06 -6.25
+mp4 first 542.192 492.129 -9.23

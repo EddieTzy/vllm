@@ -1,0 +1,17 @@
+unique videos 46
+all equal prompt lengths 210 210
+mix123 1 46 identical text 46
+eligible True 24 first ms 393.24 348.58 pct -11.36 wins 20
+eligible False 22 first ms 228.92 228.06 pct -0.38 wins 11
+mix123 4 46 identical text 35
+eligible True 24 first ms 497.86 462.03 pct -7.2 wins 19
+eligible False 22 first ms 386.78 369.43 pct -4.49 wins 15
+mix125 4 46 identical text 39
+eligible True 24 first ms 624.12 653.86 pct 4.77 wins 17
+eligible False 22 first ms 520.84 432.04 pct -17.05 wins 14
+mp4210 1 24 identical text 24
+eligible True 24 first ms 376.44 343.76 pct -8.68 wins 22
+mp4210 4 24 identical text 23
+eligible True 24 first ms 409.95 361.85 pct -11.73 wins 23
+mp4211 4 24 identical text 21
+eligible True 24 first ms 674.44 622.41 pct -7.71 wins 21

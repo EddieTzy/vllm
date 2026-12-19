@@ -1,0 +1,12 @@
+fulltest.log:FAILED tests/multimodal/media/test_video.py::test_opencv_video_io_colorspace[mp4v-mp4-True]
+fulltest.log:FAILED tests/multimodal/media/test_video.py::test_opencv_video_io_colorspace[mp4v-mp4-False]
+fulltest.log:FAILED tests/multimodal/media/test_video.py::test_opencv_video_io_colorspace[XVID-avi-True]
+fulltest.log:FAILED tests/multimodal/media/test_video.py::test_opencv_video_io_colorspace[XVID-avi-False]
+fulltest.log:ERROR tests/multimodal/test_video.py::test_video_loader_frames_sampling[opencv-num_frames]
+fulltest.log:ERROR tests/multimodal/test_video.py::test_video_loader_frames_sampling[opencv-fps]
+fulltest.log:ERROR tests/multimodal/test_video.py::test_video_loader_frames_sampling[opencv-num_frames_wins_fps]
+fulltest.log:ERROR tests/multimodal/test_video.py::test_video_loader_frames_sampling[opencv_dynamic-within_max_duration]
+fulltest.log:ERROR tests/multimodal/test_video.py::test_video_loader_frames_sampling[opencv_dynamic-exceeds_max_duration]
+fulltest.log:4 failed, 27 passed, 151 deselected, 5 errors in 104.11s (0:01:44)
+sampling.log:9 passed, 178 deselected, 4 warnings in 49.52s
+E           requests.exceptions.ConnectionError: HTTPSConnectionPool(host='vllm-public-assets.s3.us-west-2.amazonaws.com', port=443): Max retries exceeded with url: /vision_model_images/stop_sign.jpg (Caused by NameResolutionError("HTTPSConnection(host='vllm-public-assets.s3.us-west-2.amazonaws.com', port=443): Failed to resolve 'vllm-public-assets.s3.us-west-2.amazonaws.com' ([Errno -3] Temporary failure in name resolution)"))
