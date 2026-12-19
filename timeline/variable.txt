@@ -1,0 +1,4 @@
+corrupted vllm.multimodal.video_decoders.opencv 25 VideoSourceMetadata(total_frames_num=26, original_fps=5.0, duration=5.2)
+corrupted vllm.multimodal.video_decoders.opencv_b 25 VideoSourceMetadata(total_frames_num=26, original_fps=5.0, duration=5.2)
+positions and source indices vs first original [15, 16, 17, 20, 21, 22, 23, 24] [15, 16, 18, 21, 22, 23, 24, 25] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25]
+AssertionError

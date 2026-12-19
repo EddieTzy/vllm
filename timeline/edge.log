@@ -1,0 +1,24 @@
+BUDGET OK
+ROW {"file": "noedit.mp4", "fast": true, "info": [243, 25.0, 9.72], "pixel": "c59d3074dbdfc980c2e7bf434576b064ecde7d651e71c60092d64345deadacd2", "bytes": [13132800], "A": [203.74], "B": [103.13]}
+Video header claims 43 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 43 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "seek0.08.mp4", "fast": false, "info": [41, 25.0, 1.64], "pixel": "db3d40df44ad8afc1a68c7358c9cf9e64cc9708e93518730c93b4d8cf0cb5a6e", "bytes": [2764800], "A": [45.94], "B": [70.76]}
+Video header claims 234 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 234 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "seek7.7.mp4", "fast": false, "info": [41, 25.0, 1.64], "pixel": "5767c9dc67cb7094ac05b4006343ee98703f6081adabd6bc109fa22360513fec", "bytes": [2764800], "A": [202.2], "B": [207.72]}
+ROW {"file": "cut.mp4", "fast": true, "info": [46, 25.0, 1.84], "pixel": "e0ed38805b4a5ee3cc9ba4fc668798dcb9beb53e726aad1a599dd55b6af64671", "bytes": [2764800], "A": [33.63], "B": [21.37]}
+ROW {"file": "offset.mp4", "fast": true, "info": [243, 25.0, 9.72], "pixel": "c59d3074dbdfc980c2e7bf434576b064ecde7d651e71c60092d64345deadacd2", "bytes": [13132800], "A": [136.95], "B": [151.87]}
+ROW {"file": "fragmented.mp4", "fast": false, "info": [243, 25.0, 9.72], "pixel": "c59d3074dbdfc980c2e7bf434576b064ecde7d651e71c60092d64345deadacd2", "bytes": [13132800], "A": [182.41], "B": [182.49]}
+Video header claims 71 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 71 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "seek1.2.mp4", "fast": false, "info": [41, 25.0, 1.64], "pixel": "1be343051194bd898c0565317860914a4fba8e9b8ffd7983eb84d0f621081d74", "bytes": [2764800], "A": [85.44], "B": [54.71]}
+ROW {"file": "vfr.mp4", "fast": true, "info": [72, 7.659574468085107, 9.4], "pixel": "d2a1284e687f5411d59ecdcd25138777ef24b38f177b6160ba9abd7639c9c94e", "bytes": [12441600], "A": [79.53], "B": [88.02]}
+Video header claims 161 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 161 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "seek4.8.mp4", "fast": false, "info": [41, 25.0, 1.64], "pixel": "8f221ac31b3cf80e36bbce22ca2cd27267edb6d34e81d6899aabff528b0421bf", "bytes": [2764800], "A": [152.76], "B": [109.88]}
+Video header claims 109 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 109 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "seek2.7.mp4", "fast": false, "info": [41, 25.0, 1.64], "pixel": "677abf8b7e1b3633de21b7365cbfc5e000f27806ccf93cad0367f25d70074823", "bytes": [2764800], "A": [109.49], "B": [119.63]}
+Video header claims 49 frames but only 40 are presentable; sampling over the true frame count.
+Video header claims 49 frames but only 40 are presentable; sampling over the true frame count.
+ROW {"file": "seek0.33.mp4", "fast": false, "info": [40, 25.0, 1.6], "pixel": "68859b58153447a57d0a8142bcfb5026639f385bc257fe28de2845c5df1b4531", "bytes": [2764800], "A": [37.9], "B": [71.79]}

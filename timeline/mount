@@ -1,0 +1,6 @@
+set -e
+cd q3vl-profile
+mkdir -p study
+tar xf - -C study
+D=/usr/local/lib/python3.12/dist-packages/vllm/multimodal/video_decoders
+sudo docker run --rm -v "$PWD/study:/code" -w /code -v "$PWD:/study" -v "$PWD/study/opencv.py:$D/opencv.py:ro" -v "$PWD/study/opencv_b.py:$D/opencv_b.py:ro" -v "$PWD/study/base.py:$D/base.py:ro" --network none --shm-size 12g -e OMP_NUM_THREADS=6 -e VLLM_PLUGINS= -e VLLM_MEDIA_LOADING_THREAD_COUNT=2 --entrypoint python local/omni-profile:cu132-vllm035 -u "$@"

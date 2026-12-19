@@ -1,0 +1,55 @@
+1 http.log rate gain 5.96
+1 answers equal 46 prompt length equal 46 pairs 46
+req/s 1.672 1.772 5.96
+output tokens 1128 1128 0.0
+tok/s 41.008 43.451 5.96
+ALL 46
+mean first 326.944 293.505 -10.23
+median first 147.975 130.655 -11.7
+p95 first 1521.0 1427.83 -6.13
+mean full 597.889 564.282 -5.62
+median full 399.04 385.21 -3.47
+p95 full 1954.03 1858.05 -4.91
+MP4 24
+mean first 410.634 348.201 -15.2
+median first 165.655 131.88 -20.39
+p95 first 1521.0 1427.83 -6.13
+mean full 695.949 633.237 -9.01
+median full 454.105 423.15 -6.82
+p95 full 1954.03 1858.05 -4.91
+OTHER 22
+mean first 235.645 233.836 -0.77
+median first 129.385 124.79 -3.55
+p95 first 193.59 231.8 19.74
+mean full 490.915 489.059 -0.38
+median full 376.495 378.77 0.6
+p95 full 606.55 643.47 6.09
+4 http.log rate gain 3.44
+4 r124.log rate gain 1.41
+4 r125.log rate gain -0.43
+4 r126.log rate gain 0.73
+4 answers equal 157 prompt length equal 184 pairs 184
+req/s 4.215 4.267 1.23
+output tokens 4648 4662 0.3
+tok/s 106.486 108.125 1.54
+ALL 184
+mean first 503.109 500.317 -0.55
+median first 165.04 151.55 -8.17
+p95 first 2637.79 2469.33 -6.39
+mean full 850.436 832.55 -2.1
+median full 499.575 485.62 -2.79
+p95 full 3006.9 2822.0 -6.15
+MP4 96
+mean first 585.278 564.677 -3.52
+median first 174.37 149.08 -14.5
+p95 first 3144.29 3030.77 -3.61
+mean full 942.852 914.093 -3.05
+median full 543.945 536.54 -1.36
+p95 full 3452.46 3663.55 6.11
+OTHER 88
+mean first 413.47 430.105 4.02
+median first 157.335 151.955 -3.42
+p95 first 2165.75 2469.33 14.02
+mean full 749.619 743.594 -0.8
+median full 462.07 448.69 -2.9
+p95 full 2990.02 2822.0 -5.62

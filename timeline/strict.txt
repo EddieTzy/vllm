@@ -1,0 +1,5 @@
+edit vllm.multimodal.video_decoders.opencv 30 VideoSourceMetadata(total_frames_num=30, original_fps=30.0, duration=1.0)
+edit vllm.multimodal.video_decoders.opencv_b 30 VideoSourceMetadata(total_frames_num=30, original_fps=30.0, duration=1.0)
+corrupted vllm.multimodal.video_decoders.opencv 25 VideoSourceMetadata(total_frames_num=26, original_fps=5.0, duration=5.2)
+corrupted vllm.multimodal.video_decoders.opencv_b 25 VideoSourceMetadata(total_frames_num=26, original_fps=5.0, duration=5.2)
+AssertionError

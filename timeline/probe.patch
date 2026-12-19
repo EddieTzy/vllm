@@ -1,0 +1,37 @@
+--- a/vllm/multimodal/video_decoders/opencv.py
++++ b/vllm/multimodal/video_decoders/opencv.py
+@@ -160,0 +161,31 @@
++def _has_complete_mp4_timeline(data: bytes, count: int) -> bool:
++    """Conservatively skip the OpenCV end seek on ordinary short MP4s."""
++    if data[4:8] != b"ftyp" or not 1 < count <= 2048:
++        return False
++    try:
++        import av
++    except ImportError:
++        return False
++    try:
++        with av.open(BytesIO(data), format="mov") as container:
++            videos = container.streams.video
++            if len(videos) != 1:
++                return False
++            stream = videos[0]
++            if stream.frames != count or stream.name not in ("h264", "hevc"):
++                return False
++            seen = 0
++            for packet in container.demux(stream):
++                if not packet.size:
++                    continue
++                if (packet.is_discard or packet.is_corrupt or packet.pts is None
++                        or packet.pts < 0):
++                    return False
++                seen += 1
++                if seen > count:
++                    return False
++            return seen == count
++    except (ValueError, OSError, AttributeError, OverflowError, av.FFmpegError):
++        return False
++
++
+@@ -214,0 +246,2 @@
++        if original_fps > 0 and _has_complete_mp4_timeline(data, total_frames_num):
++            return VideoSourceMetadata(total_frames_num, original_fps, total_frames_num / original_fps)

@@ -1,0 +1,40 @@
+1 mp210.log rate gain 6.94
+1 mp211.log rate gain 5.48
+1 answers equal 48 prompt length equal 48 pairs 48
+req/s 1.501 1.594 6.21
+output tokens 1234 1234 0.0
+tok/s 38.58 40.974 6.21
+ALL 48
+mean first 382.09 343.092 -10.21
+median first 153.645 121.47 -20.94
+p95 first 1548.03 1460.82 -5.63
+mean full 666.277 627.346 -5.84
+median full 435.18 414.685 -4.71
+p95 full 1979.15 1890.5 -4.48
+MP4 48
+mean first 382.09 343.092 -10.21
+median first 153.645 121.47 -20.94
+p95 first 1548.03 1460.82 -5.63
+mean full 666.277 627.346 -5.84
+median full 435.18 414.685 -4.71
+p95 full 1979.15 1890.5 -4.48
+4 mp210.log rate gain 7.08
+4 mp211.log rate gain 2.62
+4 answers equal 43 prompt length equal 48 pairs 48
+req/s 3.112 3.271 5.09
+output tokens 1222 1223 0.08
+tok/s 79.237 83.342 5.18
+ALL 48
+mean first 434.771 440.929 1.42
+median first 170.43 172.305 1.1
+p95 first 3010.51 2830.23 -5.99
+mean full 790.487 809.196 2.37
+median full 533.545 530.335 -0.6
+p95 full 3417.58 3236.35 -5.3
+MP4 48
+mean first 434.771 440.929 1.42
+median first 170.43 172.305 1.1
+p95 first 3010.51 2830.23 -5.99
+mean full 790.487 809.196 2.37
+median full 533.545 530.335 -0.6
+p95 full 3417.58 3236.35 -5.3

@@ -1,0 +1,60 @@
+BUDGET OK
+ROW {"file": "Moments10.mp4", "fast": true, "info": [90, 29.97002997002997, 3.003], "pixel": "d9b9a0e4c45812d1c8b24b11a8600e22289cf5e6d0dc1b98be29e5d5672f25b2", "bytes": [1308960], "A": [44.57, 72.46], "B": [43.39, 34.95]}
+ROW {"file": "Moments04.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "6c0ebc8d6201b4a18771675ad0d49662c4ae5dbdb453be9cd8cc514120aa61b9", "bytes": [4147200], "A": [78.44, 60.03], "B": [4686.08, 65.37]}
+ROW {"file": "ssv213.webm", "fast": false, "info": [66, 12.0, 5.5], "pixel": "437c373bad85fde4096d179d35db3fb5f14455a071b6ef98988eb635c2db0680", "bytes": [2534400], "A": [74.45, 73.5], "B": [72.3, 71.48]}
+ROW {"file": "sample_video_2.avi", "fast": false, "info": [270, 29.916666666666668, 9.025069637883009], "pixel": "bac2c3ad3e276f89088811b65c7e80439e0e59d09f58d550d90d9d2ab9cd01fa", "bytes": [4147200], "A": [136.06, 132.08], "B": [145.91, 136.97]}
+ROW {"file": "Moments00.mp4", "fast": true, "info": [91, 30.0, 3.033333333333333], "pixel": "625b6f080244d89a08ecf6418afa6cdbe94bf229d800e091186947881eedf361", "bytes": [4147200], "A": [104.67, 93.1], "B": [71.54, 68.52]}
+ROW {"file": "draw.mp4", "fast": true, "info": [197, 30.0, 6.566666666666666], "pixel": "f99db8d53b71703f8b16ca990284d5008a54e57e9b465c169625214a6a5491a9", "bytes": [323481600], "A": [2883.01, 2685.2], "B": [2398.04, 2349.34]}
+ROW {"file": "ssv214.webm", "fast": false, "info": [42, 12.0, 3.5], "pixel": "f91ec7b145477e6ff317c77b1865524bacae4c507392f8e56ba7e98fa508e142", "bytes": [1814400], "A": [61.53, 74.78], "B": [64.28, 62.28]}
+ROW {"file": "Moments06.mp4", "fast": true, "info": [75, 25.0, 3.0], "pixel": "bf1c9ac5203b634c3e690a8e2072f1fd2982afd93f8960e21c24fc159f147966", "bytes": [3127680], "A": [43.72, 42.7], "B": [32.22, 31.59]}
+ROW {"file": "ssv208.webm", "fast": false, "info": [34, 12.0, 2.8333333333333335], "pixel": "e5b0b6a74db1c6aece2f0796ea67d92126ceb920dd1726c695430172aea35e82", "bytes": [1537200], "A": [31.47, 42.92], "B": [33.91, 46.25]}
+ROW {"file": "Moments07.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "7ebd743f07d66c08420cdae0b93358c0fdfe6cf65f0914072d63b48d60addf76", "bytes": [4147200], "A": [67.19, 88.87], "B": [68.94, 61.78]}
+ROW {"file": "sample_demo_3.mp4", "fast": true, "info": [146, 23.976023976023978, 6.089416666666666], "pixel": "2d56a0c8721010f94cddfab652fccaa1644901d0a251353cec290cfcc550bedf", "bytes": [8294400], "A": [154.94, 147.23], "B": [98.01, 78.37]}
+ROW {"file": "Moments15.mp4", "fast": true, "info": [91, 29.97, 3.0363697030363697], "pixel": "162c87ea32bd2bee15ca35aeafb671ac5a84ebdba846bdd74c2295a615b87c9f", "bytes": [1575936], "A": [86.81, 87.63], "B": [60.46, 54.77]}
+ROW {"file": "Moments12.mp4", "fast": true, "info": [91, 29.97002997002997, 3.036366666666667], "pixel": "9ed79575ead3b9a0015197a99b7c5d9f840fa287ba0694f08732399deebc8404", "bytes": [1575936], "A": [51.06, 74.52], "B": [53.44, 55.01]}
+ROW {"file": "Moments16.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "5535a4b82d3d5ad6191e5eac784b6fa0eb797f2885e1c51c192219c2fb902efb", "bytes": [4147200], "A": [71.86, 68.22], "B": [55.46, 54.74]}
+ROW {"file": "ssv211.webm", "fast": false, "info": [44, 12.0, 3.6666666666666665], "pixel": "d0e70c155ff9e6af37ca1ba1608081a2a3307258216084c44d8bf913f94330fb", "bytes": [1612800], "A": [34.35, 30.89], "B": [38.77, 50.2]}
+ROW {"file": "Moments18.mp4", "fast": true, "info": [76, 25.0, 3.04], "pixel": "f6987a127848fc82b89cc69581349c997724fcb62ba9daefd8f84ac3af0cb0ac", "bytes": [1575936], "A": [65.05, 73.14], "B": [49.45, 51.34]}
+ROW {"file": "ssv207.webm", "fast": false, "info": [35, 12.0, 2.9166666666666665], "pixel": "71d6cce285b6fdfff874de344b314befbdec78d216075157fa95c8f235f1c683", "bytes": [1296000], "A": [33.65, 32.53], "B": [31.65, 42.6]}
+ROW {"file": "ssv217.webm", "fast": false, "info": [46, 12.0, 3.8333333333333335], "pixel": "e11a1834c6267f857751d7f67a6d63ee69fd68cb2f4444f361821faa0588a4c9", "bytes": [2152080], "A": [59.76, 66.84], "B": [61.57, 60.27]}
+Video header claims 82 frames but only 14 are presentable; sampling over the true frame count.
+Video header claims 82 frames but only 14 are presentable; sampling over the true frame count.
+Video header claims 82 frames but only 14 are presentable; sampling over the true frame count.
+Video header claims 82 frames but only 14 are presentable; sampling over the true frame count.
+ROW {"file": "trimmed.mp4", "fast": false, "info": [14, 25.0, 0.56], "pixel": "1b6acbfd79f86d8ed46f9077f0fc13ef056139540c4f39e799d009fc351611d2", "bytes": [2764800], "A": [88.62, 112.28], "B": [104.68, 109.43]}
+ROW {"file": "Moments02.mp4", "fast": true, "info": [75, 25.0, 3.0], "pixel": "64b64f3ff2a0944214e7667aba8963904e4d9b4b08e7df1bc19af9bf25e86d9f", "bytes": [2332800], "A": [87.09, 51.04], "B": [58.91, 56.13]}
+ROW {"file": "Moments11.mp4", "fast": true, "info": [75, 25.0, 3.0], "pixel": "168e4e0c613bc6af6412de7e9aa02deee19991c0d4f7dff14a62c219c22f17dd", "bytes": [4147200], "A": [65.4, 42.32], "B": [59.74, 39.12]}
+ROW {"file": "Moments09.mp4", "fast": true, "info": [72, 24.0, 3.0], "pixel": "aa767449a1424ea86b6cb216f0dca60a226826e87b345af2a30af16b00af8457", "bytes": [4147200], "A": [65.58, 67.79], "B": [40.58, 44.39]}
+ROW {"file": "Moments03.mp4", "fast": true, "info": [90, 29.97002997002997, 3.003], "pixel": "4e5075acd1d519f8eaeae6fa44c54bb55db5a0cb32141a7cb7b82d12343dd88c", "bytes": [16588800], "A": [137.97, 157.18], "B": [95.8, 128.58]}
+ROW {"file": "ssv219.webm", "fast": false, "info": [51, 12.0, 4.25], "pixel": "c82f4a04aa5cad79abd17bbf186c8532beacd2d97b337e406ed21c5d50c57923", "bytes": [2488320], "A": [70.5, 41.53], "B": [63.25, 53.22]}
+ROW {"file": "ssv210.webm", "fast": false, "info": [67, 12.0, 5.583333333333333], "pixel": "cb2bf5dc3af07955ad27f3db34d9dcc0a0ff906d56bd3ccaafa05e3c00e4c80b", "bytes": [3381840], "A": [69.03, 69.14], "B": [56.04, 69.63]}
+ROW {"file": "ssv204.webm", "fast": false, "info": [55, 12.0, 4.583333333333333], "pixel": "7202fb6e57d72ab21830e9f60e142e9e45977f15678c70131d05eca6eea7f3b7", "bytes": [2766960], "A": [82.01, 83.97], "B": [77.53, 85.3]}
+ROW {"file": "ssv201.webm", "fast": false, "info": [35, 12.0, 2.9166666666666665], "pixel": "1ad9d93aa47f43debe3538721c9ce3c1ca3931606214c5277e6a6c76d57686b5", "bytes": [1537200], "A": [46.59, 50.05], "B": [47.76, 41.4]}
+ROW {"file": "Moments17.mp4", "fast": true, "info": [72, 23.976023976023978, 3.0029999999999997], "pixel": "07842ab57fcc75ebee52b4f87d08370941de2ef93136cd140a15930b5446d63d", "bytes": [4147200], "A": [67.75, 74.9], "B": [52.8, 53.66]}
+ROW {"file": "Moments01.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "fb5705c4e3899179f6dadab15977018a4ab584e5de4abfd4f62d065645f6e5af", "bytes": [3110400], "A": [90.3, 86.0], "B": [59.47, 63.74]}
+ROW {"file": "Moments05.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "fffb7f560cbbbb782b05211ad6a3f984bb916fae4f4ccd2389dc18d7f089eaa8", "bytes": [4147200], "A": [87.19, 63.43], "B": [56.69, 57.09]}
+ROW {"file": "ssv215.webm", "fast": false, "info": [45, 12.0, 3.75], "pixel": "9615b41bbc16ebc9f92df61259b030fb4c86eef1668d20852b991f1c5c72c648", "bytes": [1612800], "A": [53.07, 56.01], "B": [56.41, 61.14]}
+ROW {"file": "Moments13.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "913a79f485227c2d7ab126340b356e67f2e631a7030981ea7f3a52bac91d880f", "bytes": [4147200], "A": [67.43, 74.35], "B": [42.45, 50.89]}
+ROW {"file": "ssv203.webm", "fast": false, "info": [66, 12.0, 5.5], "pixel": "72b54f7f9ffb238f10c776f46cce676c0e281640e39994d4fabeece81a857dfe", "bytes": [3381840], "A": [71.85, 68.78], "B": [71.6, 70.27]}
+ROW {"file": "ssv209.webm", "fast": false, "info": [32, 12.0, 2.6666666666666665], "pixel": "82916342263b03908ce83ddeefcda955770b52635223a758a4eca800a6a0b55d", "bytes": [1537200], "A": [44.84, 31.68], "B": [47.16, 37.3]}
+ROW {"file": "ssv202.webm", "fast": false, "info": [52, 12.0, 4.333333333333333], "pixel": "92dd4efa2ca03fb8ff678b56fafa434d2776f315f980089903f716f01788ccec", "bytes": [2459520], "A": [65.52, 65.18], "B": [57.79, 66.11]}
+ROW {"file": "Moments08.mp4", "fast": true, "info": [72, 23.976, 3.0030030030030033], "pixel": "e6f1e988e43fb53343d4ead4fbbb6ccb33cb31b7ff03ff1ec45c50c608dcb382", "bytes": [2101248], "A": [76.05, 58.68], "B": [52.58, 44.74]}
+ROW {"file": "ssv218.webm", "fast": false, "info": [45, 12.0, 3.75], "pixel": "420999bd8c1f43cf6a009ec94ae5458b46e6306d6c42718a1ed9c569f27bfc21", "bytes": [1612800], "A": [41.55, 35.85], "B": [48.21, 41.86]}
+ROW {"file": "pedestrians.avi", "fast": false, "info": [795, 10.0, 79.5], "pixel": "27a75832303a1bc539c394366478021909fde71064a8b87489c0585f72e7e14d", "bytes": [211009536], "A": [1443.17, 1292.03], "B": [1329.24, 1289.57]}
+ROW {"file": "Big_Buck_Bunny_720_10s_10MB.mp4", "fast": true, "info": [300, 30.0, 10.0], "pixel": "6ebaf780c55d66de95986fe4e4f509c78f58864f22fb0e5e70cfe50f1065b140", "bytes": [55296000], "A": [681.66, 678.72], "B": [626.22, 614.43]}
+ROW {"file": "ssv200.webm", "fast": false, "info": [62, 12.0, 5.166666666666667], "pixel": "703d1ed8ddc739c8e5b8f64898d41878e0deed0928906a4471e25d4567186fd6", "bytes": [3074400], "A": [87.65, 85.16], "B": [81.71, 87.09]}
+ROW {"file": "Moments14.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "609eef9ebff0f3b243bf029e91d41be70d9493878644a4c9fe4eb5b613f1272f", "bytes": [4147200], "A": [59.93, 55.97], "B": [53.22, 65.3]}
+ROW {"file": "sample_demo_1.mp4", "fast": true, "info": [243, 25.0, 9.72], "pixel": "c59d3074dbdfc980c2e7bf434576b064ecde7d651e71c60092d64345deadacd2", "bytes": [13132800], "A": [207.46, 197.86], "B": [113.9, 105.87]}
+ROW {"file": "ssv212.webm", "fast": false, "info": [46, 12.0, 3.8333333333333335], "pixel": "a445be46462599543288d52580ed4aabfa3ce0617b22b66b586756a9f1d1d8b1", "bytes": [1814400], "A": [78.71, 73.72], "B": [82.38, 73.26]}
+Video header claims 59 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 59 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 59 frames but only 41 are presentable; sampling over the true frame count.
+Video header claims 59 frames but only 41 are presentable; sampling over the true frame count.
+ROW {"file": "ssv206.webm", "fast": false, "info": [41, 12.0, 3.4166666666666665], "pixel": "9a1de356d040fa6b78cae51176765576026438cd9f8f55ec05ccf3bc1a8f5b49", "bytes": [1382400], "A": [44.28, 54.35], "B": [57.22, 55.77]}
+ROW {"file": "ssv216.webm", "fast": false, "info": [50, 12.0, 4.166666666666667], "pixel": "ef9bb39c28e974321fc25ce3a285db77dd3137ce2e0796a6db2d7849e8580d91", "bytes": [2073600], "A": [49.39, 49.15], "B": [55.38, 49.33]}
+Video header claims 48 frames but only 30 are presentable; sampling over the true frame count.
+Video header claims 48 frames but only 30 are presentable; sampling over the true frame count.
+Video header claims 48 frames but only 30 are presentable; sampling over the true frame count.
+Video header claims 48 frames but only 30 are presentable; sampling over the true frame count.
+ROW {"file": "ssv205.webm", "fast": false, "info": [30, 12.0, 2.5], "pixel": "f47f045849d2f7ab27dce62ff42ba867abc299c43dca4a6841585bcd0017585c", "bytes": [1152000], "A": [40.52, 33.3], "B": [29.72, 35.69]}
+ROW {"file": "Moments19.mp4", "fast": true, "info": [90, 30.0, 3.0], "pixel": "207365f39903ea64c11a9498015bad1d4dd0749edb1d2fd0c369e095fa096654", "bytes": [3271680], "A": [93.78, 71.28], "B": [56.06, 54.85]}

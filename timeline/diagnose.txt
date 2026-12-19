@@ -1,0 +1,11 @@
+A 25 [] 39393508d954
+B 25 [23, 24] d310cd2977b0
+B 25 [23, 24] 6bb5252cdbcf
+A 25 [23, 24] 51bc827e5468
+A 25 [23, 24] a6f81b2a158b
+B 25 [23, 24] 264ab4563858
+B 25 [23, 24] 966dd59c7283
+A 25 [23, 24] d2acfa418532
+corrupted.mp4 <class 'av.error.InvalidDataError'> [Errno 1094995529] Invalid data found when processing input
+media/draw.mp4 ok
+media/sample_demo_1.mp4 ok
