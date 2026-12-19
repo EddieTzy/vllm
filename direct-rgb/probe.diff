@@ -1,0 +1,37 @@
+--- a/vllm/multimodal/video_decoders/opencv.py
++++ b/vllm/multimodal/video_decoders/opencv.py
+@@ -6,0 +7 @@
++from contextvars import ContextVar
+@@ -117,0 +119,3 @@
++_target = ContextVar("target", default=None)
++
++
+@@ -130,0 +135,7 @@
++            try:
++                os.posix_fallocate(fd, 0, size)
++                buf = mmap.mmap(fd, size, access=mmap.ACCESS_WRITE)
++            except OSError:
++                return
++            stack.callback(buf.close)
++            stack.callback(_target.reset, _target.set(buf))
+@@ -140,0 +152,4 @@
++        if _target.get() is not None and np.shares_memory(frames, np.frombuffer(_target.get(), dtype=np.uint8)):
++            if frames.nbytes == size:
++                return (_FrameLayout(frames.shape), *metadata)
++            return (frames.copy(), *metadata)
+@@ -149 +164 @@
+-                if os.write(fd, memoryview(frames).cast("B")) == frames.nbytes:
++                if (_ for _ in ()).throw(AssertionError("unexpected copy path")):
+@@ -468 +483,4 @@
+-        frames = np.empty((num_expected_frames, height, width, 3), dtype=np.uint8)
++        shape = (num_expected_frames, height, width, 3)
++        buf = _target.get()
++        direct = buf is not None and len(buf) == math.prod(shape)
++        frames = np.ndarray(shape, dtype=np.uint8, buffer=buf) if direct else np.empty(shape, dtype=np.uint8)
+@@ -486 +504,5 @@
+-                    frames[i] = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
++                    if direct:
++                        out = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB, dst=frames[i])
++                        assert out.ctypes.data == frames[i].ctypes.data
++                    else:
++                        frames[i] = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
